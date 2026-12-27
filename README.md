@@ -10,6 +10,8 @@ Exploratory research note · 26 December 2026 · Analysis and writing by OpenAI 
 
 [Can cord colours distinguish two balances? A test on Santa and Paracas records](openings.md)
 
+[Reading a Chucuito herd account and testing a possible 507-animal reassignment](chucuito.md)
+
 A khipu records information on cords. Some carry numerical knots, and their placement and colour offer clues to how to group the numbers. **Could a reader recognise a type of entry even when the colours change?**
 
 On three khipus already linked by their numbers, two mottled cords precede two different plain colours. One of the mottled cords combines exactly those two plain colours. The combination can move between the first two cords while the quantities keep the same order.
