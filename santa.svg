@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="552" viewBox="0 0 980 552" role="img" aria-labelledby="title desc">
+  <title id="title">A proposed difference between 15 and 105 on UR090</title>
+  <desc id="desc">Pendants 93 and 94 both have a five-turn long knot at 18.5 centimetres. Their single knots are at 8 and 3 centimetres. Neighbouring pendants 95 and 96 have single knots at 7.5. Pendant 100 has both bands, at 2.5 and 5.5 centimetres.</desc>
+  <rect width="980" height="552" fill="#faf8f1" rx="12"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#1e3336">
+    <text x="31" y="39" font-size="23" font-weight="bold">UR090  ·  Knot positions</text>
+    <circle cx="492" cy="32" r="7" fill="#ae481f"/>
+    <text x="509" y="39" font-size="17">Single knot</text>
+    <rect x="671" y="22" width="14" height="20" fill="#06645f" rx="3"/>
+    <text x="697" y="39" font-size="17">Long knot, turns shown</text>
+    <rect x="116" y="62" width="323" height="422" rx="10" fill="#f5eadb"/>
+    <g text-anchor="middle" font-size="18" font-weight="bold">
+      <text x="201" y="91">p93</text><text x="356" y="91">p94</text>
+      <text x="518" y="91">p95</text><text x="653" y="91">p96</text>
+      <text x="866" y="91">p100</text>
+    </g>
+    <path d="M92 112H745 M789 112H948" stroke="#34494a" stroke-width="5"/>
+    <path d="M90 182H950 M90 252H950 M90 322H950 M90 392H950" stroke="#c5c4b9" stroke-dasharray="4 4"/>
+    <g font-size="16" text-anchor="end" fill="#4e6260">
+      <text x="75" y="118">0 cm</text><text x="75" y="188">5</text><text x="75" y="258">10</text>
+      <text x="75" y="328">15</text><text x="75" y="398">20</text>
+    </g>
+    <path d="M201 112V410 M356 112V410 M518 112V410 M653 112V410 M866 112V410" fill="none" stroke="#95836c" stroke-width="3"/>
+    <g fill="#ae481f">
+      <circle cx="201" cy="224" r="8"/><circle cx="356" cy="154" r="8"/>
+      <circle cx="518" cy="217" r="8"/><circle cx="653" cy="217" r="8"/>
+      <circle cx="866" cy="147" r="8"/><circle cx="866" cy="189" r="8"/>
+    </g>
+    <g fill="#913a18" font-size="18" font-weight="bold">
+      <text x="218" y="230">8</text><text x="373" y="160">3</text>
+      <text x="535" y="223">7.5</text><text x="670" y="223">7.5</text>
+      <text x="883" y="153">2.5</text><text x="883" y="195">5.5</text>
+    </g>
+    <g fill="#06645f">
+      <rect x="189" y="357" width="24" height="28" rx="4"/><rect x="344" y="357" width="24" height="28" rx="4"/>
+      <rect x="506" y="371" width="24" height="28" rx="4"/><rect x="641" y="364" width="24" height="28" rx="4"/>
+      <rect x="854" y="350" width="24" height="28" rx="4"/>
+    </g>
+    <g fill="white" text-anchor="middle" font-size="16" font-weight="bold">
+      <text x="201" y="377">5</text><text x="356" y="377">5</text><text x="518" y="391">4</text>
+      <text x="653" y="384">5</text><text x="866" y="370">6</text>
+    </g>
+    <g font-size="17" fill="#075652">
+      <text x="222" y="377">18.5</text><text x="377" y="377">18.5</text><text x="539" y="391">19.5</text>
+      <text x="674" y="384">19</text><text x="887" y="370">18</text>
+    </g>
+    <text x="21" y="459" font-size="16">Proposed</text>
+    <g text-anchor="middle" font-size="25" font-weight="bold">
+      <text x="201" y="460">15</text><text x="356" y="460">105</text>
+      <text x="518" y="460">14</text><text x="653" y="460">15</text><text x="866" y="460">116</text>
+    </g>
+    <text x="31" y="521" font-size="16" fill="#475b5c">Vertical distances in cm from the main cord. The drawing omits cord ends, subsidiary cords and p97–99.</text>
+  </g>
+</svg>
