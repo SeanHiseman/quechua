@@ -32,6 +32,7 @@ Start with [the four-cord colour pattern](studies/ica-colour-pattern/README.md).
 ### Pachacamac and Huacho
 
 - [A recurring middle row and a possible lost 2 in the Berlin accounts](studies/berlin-three-rows/README.md)
+- [Reading the three rows of UR232 from their cords and totals](studies/berlin-row-readings/README.md)
 
 ### Inkawasi and Chucuito
 
