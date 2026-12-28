@@ -62,9 +62,9 @@ Both shortfalls occur where the first colour is AB. They are also the first two 
 
 ## UR006 · A clue to what the four rows represent
 
-On [UR006](cycles.md), two numerical tests suggested four recurring row types, called A, B, C and D here. The order is ABCD five times and then BCDA. We can check part of that result by ignoring amounts and asking **where a pendant has a subsidiary cord**.
+On [UR006](../leymebamba-cycles/README.md), two numerical tests suggested four recurring row types, called A, B, C and D here. The order is ABCD five times and then BCDA. We can check part of that result by ignoring amounts and asking **where a pendant has a subsidiary cord**.
 
-Use the [twenty regular positions](leymebamba.md) in each row, setting aside red VR pendants and blank, childless GG pendants. Count each position with at least one side cord once, even when the side cord is blank. In rows 5–24 **all 28 positions with branches fall in fields 13–16**. The counts in these four fields are 7, 7, 5 and 9. The other 320 positions have none. The opening four rows also have branches elsewhere.
+Use the [twenty regular positions](../leymebamba-rows/README.md) in each row, setting aside red VR pendants and blank, childless GG pendants. Count each position with at least one side cord once, even when the side cord is blank. In rows 5–24 **all 28 positions with branches fall in fields 13–16**. The counts in these four fields are 7, 7, 5 and 9. The other 320 positions have none. The opening four rows also have branches elsewhere.
 
 This is the same block of four fields that changes places with field 17 in the parallel account on UR009. Here is the count within that block, including the opening rows.
 
@@ -79,7 +79,7 @@ This is the same block of four fields that changes places with field 17 in the p
 
 At least two positions carry branches in **12 of 12 B or C rows** and **1 of 12 A or D rows**, the exception being row 1. Of the 17 possible contiguous spans of four, only 13–16 catches every B and C. The next span, 14–17, catches ten and includes two A or D rows. The rule distinguishes two pairs of roles. It cannot tell B from C or A from D.
 
-The [corresponding pendants on UR009](leymebamba.csv) reproduce the 0, 2, 2, 0 pattern of rows 13–16 after the shift. Check p135–132, 102–99, 71–68 and 39–36 in that order. This is another copy of the same passage. UR021 has a different layout and does not supply a straightforward third test of the twenty positions.
+The [corresponding pendants on UR009](../leymebamba-rows/leymebamba.csv) reproduce the 0, 2, 2, 0 pattern of rows 13–16 after the shift. Check p135–132, 102–99, 71–68 and 39–36 in that order. This is another copy of the same passage. UR021 has a different layout and does not supply a straightforward third test of the twenty positions.
 
 ### Do the rows repeat after twelve?
 
@@ -118,4 +118,4 @@ There is a substantial extra assumption here. UR005 shows why two amounts on one
 
 ## Reproduce
 
-Place [readings.py](readings.py) beside [khipu.db from Open Khipu Repository 2.1.0](https://raw.githubusercontent.com/khipulab/open-khipu-repository/1b9c8661f277c3764c7e3ec9935eeac3fbbe5970/data/khipu.db) and run `python readings.py` with Python 3.11 or later. See the [database checksum](README.md#reproduce). The script opens the database read-only. It uses OKR cord ordinals and recorded knot values. The [diagram](ur005.svg) uses cord IDs 3000268–3000283, recorded lengths and cluster start positions. Horizontal spacing is schematic. The diagram omits thread markers and side cords.
+Put `khipu.db` from OKR 2.1.0 in [`data/`](../../data/README.md) and run `python studies/ur005-to-ur007/readings.py` from the repository root with Python 3.11 or later. See the [database checksum](../../data/README.md). The script opens the database read-only. It uses OKR cord ordinals and recorded knot values. The [diagram](ur005.svg) uses cord IDs 3000268–3000283, recorded lengths and cluster start positions. Horizontal spacing is schematic. The diagram omits thread markers and side cords.

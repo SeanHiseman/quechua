@@ -10,9 +10,9 @@ from itertools import permutations
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
-db = here / "khipu.db"
+db = here.parents[1] / "data/khipu.db"
 if not db.exists():
-    db = next((here.parent / "datasets/open-khipu-repository-2.1.0").rglob(db.name))
+    db = next((here.parents[2] / "datasets/open-khipu-repository-2.1.0").rglob(db.name))
 con = sqlite3.connect(db.resolve().as_uri() + "?mode=ro", uri=True)
 rows = con.execute("""
     WITH amounts AS (SELECT cord_id, sum(knot_value_type) v FROM knot GROUP BY cord_id)
@@ -153,7 +153,7 @@ def family(i):
 
 def chucuito():
     with redirect_stdout(io.StringIO()):
-        src = runpy.run_path(str(here / "chucuito.py"))
+        src = runpy.run_path(str(here.parent / "chucuito-herd-account/chucuito.py"))
     loose = defaultdict(Counter)
     with src["master"].open(encoding="utf-8-sig") as f:
         for r in csv.DictReader(f):

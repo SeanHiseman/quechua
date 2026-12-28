@@ -5,9 +5,9 @@ from itertools import groupby, pairwise, permutations
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-MASTER = HERE / "maestro_cuerdas.csv"
+MASTER = HERE.parents[1] / "data/maestro_cuerdas.csv"
 if not MASTER.exists():
-    MASTER = next((HERE.parent / "datasets/what-the-khipus-add-up-to-689").rglob(MASTER.name))
+    MASTER = next((HERE.parents[2] / "datasets/what-the-khipus-add-up-to-689").rglob(MASTER.name))
 
 skip = {"UR088": set(), "UR089": {73, 140}, "UR090": {31, 38, 57, 58, 59, 60}, "UR091": set()}
 cords, subs, attached = defaultdict(dict), Counter(), defaultdict(list)

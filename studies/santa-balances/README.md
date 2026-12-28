@@ -8,7 +8,7 @@ This gives a possible way to recognise the roles of two fields even before assig
 
 ## How to read the cue
 
-Use the same six positions as in [the previous study](cohorts.md). Positions 2 and 4 are proposed balances. Position 3 adds to 2. Position 5 adds to 4 and often receives an amount from the preceding row's position 6.
+Use the same six positions as in [the previous study](../santa-cohorts/README.md). Positions 2 and 4 are proposed balances. Position 3 adds to 2. Position 5 adds to 4 and often receives an amount from the preceding row's position 6.
 
 Within each sequence, scan forward separately on positions 2 and 4. Stop at the **first pendant in each position that has direct subsidiaries**, including those without recorded knots. These two pendants can fall in different rows. Call a set plain if each subsidiary has one colour code, even if the cords differ from each other. Call it mixed if at least one cord combines or changes colours. The comparison uses neither totals nor knot types.
 
@@ -33,7 +33,7 @@ The p numbers identify the parent pendants. A colon or hyphen in the colour code
 - **Across all 112 rows.** Position 2 is plain in 23 of its 50 occupied rows, position 4 in 6 of 55. In the 33 rows where both have attachments, 10 have plain on 2 and mixed on 4, zero have the reverse, 19 have both mixed and four both plain. Excluding subsidiaries with a recorded zero gives the same 10/10 openings and 10 versus zero contrasting rows. One row drops out of the contrast and another enters.
 - **Elsewhere.** On UR118 the opening contrast holds. On UR119 it reverses. In the 28 Paracas rows with usable attachments in both fields, the two directions occur seven and five times. This is weak evidence for a general convention. UR092 has only one direct subsidiary in the master, on p2, so it cannot supply a paired check.
 
-As a separate check, I repeated the Santa comparison with the [Open Khipu Repository 2.1.0 database](README.md#reproduce). Joining level-two cords to their parents by `pendant_from` and reading `ascher_cord_color.full_color` gives the same 20 first parent numbers and the same 33 paired classifications. The catalogues share observations. They also differ in details, including an extra subsidiary at UR087 p304 in OKR.
+As a separate check, I repeated the Santa comparison with the [Open Khipu Repository 2.1.0 database](../../data/README.md). Joining level-two cords to their parents by `pendant_from` and reading `ascher_cord_color.full_color` gives the same 20 first parent numbers and the same 33 paired classifications. The catalogues share observations. They also differ in details, including an extra subsidiary at UR087 p304 in OKR.
 
 ### What if the starts were arbitrary?
 
@@ -72,12 +72,12 @@ Thus a literal stock reading requires rapid replacement in the first category an
 
 ## A test on new evidence
 
-On a new Santa-like record with an independently identified start, identify the two balance fields but conceal their numeric histories. Use the first attached cords to predict which field receives the delayed input from position 6 through 5. Predict the field with a multicoloured attachment. Record a tie or missing field as unclassified. Then expose the numbers and test both assignments against the equations, keeping every failure. A reliable reversal would count against the cue. [A standalone archival search prompt](archive-search.md) describes a complementary test with documentary evidence.
+On a new Santa-like record with an independently identified start, identify the two balance fields but conceal their numeric histories. Use the first attached cords to predict which field receives the delayed input from position 6 through 5. Predict the field with a multicoloured attachment. Record a tie or missing field as unclassified. Then expose the numbers and test both assignments against the equations, keeping every failure. A reliable reversal would count against the cue. [A standalone archival search prompt](../chucuito-herd-account/archive-search.md) describes a complementary test with documentary evidence.
 
 ## Reproduce
 
-Run `python openings.py` with [openings.py](openings.py) and the [pinned master CSV](https://raw.githubusercontent.com/dariodemh/quipus/867b59078ca5014e2f3255983ee1936c08bab9b6/analisis/36_corpus_maestro/maestro_cuerdas.csv) together. Python 3.11 or later, standard library only. See [input checksums](README.md#reproduce). The script uses `tipo=p`, levels 0 and 1, the literal `color` field and the unmodified `valor` readings. A single code is an uninterrupted sequence of uppercase letters or digits. Skip a field with no attachments or an empty colour. P and M in the output mean plain and mixed.
+Put `maestro_cuerdas.csv` in [`data/`](../../data/README.md) and run `python studies/santa-balances/openings.py` from the repository root. Python 3.11 or later, standard library only. See [input checksums](../../data/README.md). The script uses `tipo=p`, levels 0 and 1, the literal `color` field and the unmodified `valor` readings. A single code is an uninterrupted sequence of uppercase letters or digits. Skip a field with no attachments or an empty colour. P and M in the output mean plain and mixed.
 
 The six-cord accounting precedents include [Marcia and Robert Ascher (1972), pp. 295–296](https://www.jstor.org/stable/41133342) and David Bonilla, *La cuenta de la cuarta cuerda y las secundarias como salidas en khipus de Santa y Paracas*, v1.1, 24 November 2026 ([v1.0 record](https://doi.org/10.5281/zenodo.24387185)). Bonilla already compared subsidiary colours by position, studied different rates of turnover and reported the five-step fourth-position calculation. See his `COLOR_SECUNDARIAS.md`, `POBLACION.md`, `CUENTAS.md` and P304.
 
-The starts follow Bonilla's `p231_consenso.csv` with [the UR090 colour cut](santa.md). UR087 uses every fourth row. UR089 uses three ten-row sections separated by gaps. UR088, UR090 and UR091 each supply one sequence. The two Paracas objects are separate comparisons. I tested the colour contrast at the first attachments, the run of exact offsets and the bounds on original stock. Priority for these tests has not been established.
+The starts follow Bonilla's `p231_consenso.csv` with [the UR090 colour cut](../santa-decimal-places/README.md). UR087 uses every fourth row. UR089 uses three ten-row sections separated by gaps. UR088, UR090 and UR091 each supply one sequence. The two Paracas objects are separate comparisons. I tested the colour contrast at the first attachments, the run of exact offsets and the bounds on original stock. Priority for these tests has not been established.

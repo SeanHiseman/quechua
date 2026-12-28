@@ -93,7 +93,7 @@ Loop 14 suggests that a subsidiary could sometimes represent a neighbouring entr
 
 ## What happened to the calendar hypothesis?
 
-The [Arica comparison](registers.md) led me to Leymebamba. On UR058B, pendant 45 has twelve knotted descendants, p46 carries a long 3 and two figure-eights giving 5, and p47 ends in a bundle catalogued as thirty unknotted strings. **12 × 30 + 5 = 365**, even without using the proposed hundreds on p45. A [historical reconstruction by Clements Markham](https://en.wikisource.org/wiki/The_Incas_of_Peru/Chapter_9) discusses that division of the year. It cannot establish the use of the Arica record.
+The [Arica comparison](../arica-ur058b/README.md) led me to Leymebamba. On UR058B, pendant 45 has twelve knotted descendants, p46 carries a long 3 and two figure-eights giving 5, and p47 ends in a bundle catalogued as thirty unknotted strings. **12 × 30 + 5 = 365**, even without using the proposed hundreds on p45. A [historical reconstruction by Clements Markham](https://en.wikisource.org/wiki/The_Incas_of_Peru/Chapter_9) discusses that division of the year. It cannot establish the use of the Arica record.
 
 There are serious obstacles. Of 38,854 level-one records, only p47 has thirty direct children. They represent one bundle count, with no individual length measurements. The twelve numbered descendants of p45 are split across two levels. Its group is separated from p46 by **40 cm**, the largest gap on B. There are no twelve repeating month rows like the regular groups on UR006.
 
@@ -103,6 +103,6 @@ On UR006 the regular groups and loop children sum to 361 + 368 = 729 in this dat
 
 ## Reproduce
 
-Put [leymebamba.py](leymebamba.py) beside [khipu.db from OKR 2.1.0](https://raw.githubusercontent.com/khipulab/open-khipu-repository/1b9c8661f277c3764c7e3ec9935eeac3fbbe5970/data/khipu.db) and run `python leymebamba.py` with Python 3.11 or later. The script opens the database read-only, prints the tests and writes [leymebamba.csv](leymebamba.csv) beside the script. See the [database checksum](README.md#reproduce).
+Put `khipu.db` from OKR 2.1.0 in [`data/`](../../data/README.md) and run `python studies/leymebamba-rows/leymebamba.py` from the repository root with Python 3.11 or later. The script opens the database read-only, prints the tests and writes [leymebamba.csv](leymebamba.csv) beside the script. See the [database checksum](../../data/README.md).
 
 Pendant numbers are OKR ordinals. Each UR006 row is the regular group preceding a PA or TPA loop, skipping M markers. The top cord p24 is excluded. Codes come from cords with one colour record. Each comparison uses the sum of recorded knot contributions on a cord plus a separate, ordered comparison of its children, recursively. In the CSV, suffixes 6 and 9 identify the object. Fields count retained positions from one, in the respective reading directions. A match requires identical tree readings, regardless of colour. No proposed correction enters the file. I have not examined the original khipus.

@@ -43,7 +43,7 @@ Across OKR, 415 pendants have the same two-cluster format and at least two posit
 
 ## Can a reader recognise a breakdown before seeing the last amount?
 
-The [previous UR113 study](https://github.com/dariodemh/quipus/blob/867b59078ca5014e2f3255983ee1936c08bab9b6/analisis/ds/k_UR113/informe.md) reports 17 exact totals in 95 families and a tendency for dark brown to come last. [Earlier work on depth](https://github.com/dariodemh/quipus/blob/867b59078ca5014e2f3255983ee1936c08bab9b6/analisis/ds/t_subsidiarias_profundas/informe.md) also identifies this object. Here I test whether colour and depth help decide **which rows to add**. The [Inkawasi study](physical.md) motivated the comparison. The dark-brown rule emerged on UR113 itself.
+The [previous UR113 study](https://github.com/dariodemh/quipus/blob/867b59078ca5014e2f3255983ee1936c08bab9b6/analisis/ds/k_UR113/informe.md) reports 17 exact totals in 95 families and a tendency for dark brown to come last. [Earlier work on depth](https://github.com/dariodemh/quipus/blob/867b59078ca5014e2f3255983ee1936c08bab9b6/analisis/ds/t_subsidiarias_profundas/informe.md) also identifies this object. Here I test whether colour and depth help decide **which rows to add**. The [Inkawasi study](../inkawasi-adjustments/README.md) motivated the comparison. The dark-brown rule emerged on UR113 itself.
 
 A family consists of a pendant and the cords directly attached to it, in recorded order. A dark ending means the last of those cords is plain dark brown (KB) or a mixture or sequence of dark brown and white (KB:W, W:KB, KB-W or W-KB). Other combinations are outside the rule.
 
@@ -87,4 +87,4 @@ For object identification use **UR113 / KH0349**, 332 pendants, OKR cord IDs **3
 
 ## Reproduce
 
-Place [nazca.py](nazca.py) and [OKR 2.1.0 khipu.db](https://raw.githubusercontent.com/khipulab/open-khipu-repository/1b9c8661f277c3764c7e3ec9935eeac3fbbe5970/data/khipu.db) together and run `python nazca.py` with Python 3.11 or later. The script uses the standard library and opens the database read-only. It prints the individual predictions, controls, knot positions and four alternative readings. The [diagram](nazca.svg) plots cluster starts, with one dot per cluster regardless of knot count. The data checksum is in the [repository instructions](README.md#reproduce).
+Put `khipu.db` from OKR 2.1.0 in [`data/`](../../data/README.md) and run `python studies/nazca-ur113/nazca.py` from the repository root with Python 3.11 or later. The script uses the standard library and opens the database read-only. It prints the individual predictions, controls, knot positions and four alternative readings. The [diagram](nazca.svg) plots cluster starts, with one dot per cluster regardless of knot count. The data checksum is in the [repository instructions](../../data/README.md).

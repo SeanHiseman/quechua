@@ -7,11 +7,11 @@ from itertools import combinations, product
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-DB = HERE / "khipu.db"
-MASTER = HERE / "maestro_cuerdas.csv"
+DB = HERE.parents[1] / "data/khipu.db"
+MASTER = HERE.parents[1] / "data/maestro_cuerdas.csv"
 # The original research collection keeps both files in extracted archives.
 if not DB.exists() and not MASTER.exists():
-    data = HERE.parent / "datasets"
+    data = HERE.parents[2] / "datasets"
     DB = next((data / "open-khipu-repository-2.1.0").rglob(DB.name), DB)
     MASTER = next((data / "what-the-khipus-add-up-to-689").rglob(MASTER.name), MASTER)
 ANCHORS = {("KH0159", 4), ("KH0165", 1), ("KH0165", 2)}
@@ -207,7 +207,7 @@ def audit(db):
 
 if __name__ == "__main__":
     if not DB.is_file() or not MASTER.is_file():
-        raise SystemExit("Place khipu.db and maestro_cuerdas.csv next to ica.py as described in README.md.")
+        raise SystemExit("Place khipu.db and maestro_cuerdas.csv in data/ as described in data/README.md.")
     with sqlite3.connect(DB.as_uri()+"?mode=ro", uri=True) as db:
         groups = list(okr_groups(db))
         master = list(master_groups())

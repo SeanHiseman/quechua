@@ -78,6 +78,6 @@ Check the original or a calibrated photograph with the totals hidden. Mark the t
 
 ## Reproduce
 
-Run `python santa.py` with [santa.py](santa.py) and the [same two pinned inputs](README.md#reproduce) in one directory. Python 3.11 or later, standard library only. The script reads the files without changing either. The master CSV supplies the initial numbers, measurements and subsidiary totals. OKR supplies the cross-check on pendant measurements and a second set of totals.
+Put both pinned inputs in [`data/`](../../data/README.md) and run `python studies/santa-decimal-places/santa.py` from the repository root. Python 3.11 or later, standard library only. The script reads the files without changing either. The master CSV supplies the initial numbers, measurements and subsidiary totals. OKR supplies the cross-check on pendant measurements and a second set of totals.
 
 For the comparison outside UR090, require consecutive main pendant numbers, one cluster of 1–9 single knots on each of the two following pendants and agreement between their counts and catalogued tens digits. Require the test pendant to start its single-knot sequence with one knot. For scoring, one-band readings must be 10–19 or 100–109, and two-band readings must agree with the counts at both decimal places. Repeated windows can overlap. For UR090 the two reference counts and positions alone determine eligibility. The script also prints every candidate, the eight rows, all discrepancies and all eight reading combinations.

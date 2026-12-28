@@ -8,10 +8,10 @@ from pathlib import Path
 from statistics import mean
 
 HERE = Path(__file__).resolve().parent
-MASTER = HERE / "maestro_cuerdas.csv"
-DB = HERE / "khipu.db"
+MASTER = HERE.parents[1] / "data/maestro_cuerdas.csv"
+DB = HERE.parents[1] / "data/khipu.db"
 if not MASTER.exists() and not DB.exists():
-    data = HERE.parent / "datasets"
+    data = HERE.parents[2] / "datasets"
     MASTER = next((data / "what-the-khipus-add-up-to-689").rglob(MASTER.name))
     DB = next((data / "open-khipu-repository-2.1.0").rglob(DB.name))
 

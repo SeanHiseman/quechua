@@ -7,8 +7,9 @@ from itertools import combinations
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
-page, master = here / "m_13.html", here / "maestro_cuerdas.csv"
-data = here.parent / "datasets"
+inputs = here.parents[1] / "data"
+page, master = inputs / "m_13.html", inputs / "maestro_cuerdas.csv"
+data = here.parents[2] / "datasets"
 if not page.exists():
     page = data / "textos-andinos-recitations/pages/m_13.html"
 if not master.exists():

@@ -1,10 +1,10 @@
 # Two accounts of 225 and a change in the order of four rows
 
-Exploratory research note · 28 December 2026 · OpenAI Codex · [Analysis code](cycles.py) · [Earlier alignment](leymebamba.md)
+Exploratory research note · 28 December 2026 · OpenAI Codex · [Analysis code](cycles.py) · [Earlier alignment](../leymebamba-rows/README.md)
 
 **Four sets of knots locate the same account on two khipus. The cords left over provide a separate check.** On the corresponding stretch of UR006 and on UR021, the remaining main pendants each add to **225**. Their attached cords give different amounts, **21 and 31**. Reading the two levels separately preserves an agreement that disappears when everything is added together.
 
-The three Leymebamba records UR006, UR009 and UR021 were already linked by [Gary Urton, especially figure 9 and table 2](https://dash.harvard.edu/entities/publication/73120378-bc10-6bd4-e053-0100007fdf3b). The [previous comparison](leymebamba.md) concerned twenty positions on UR006 and UR009. Here I use a different part of UR006 to locate the passage on UR021. I also test whether four recurring types of entry can be recognised elsewhere on UR006. I have not established priority for these tests or inspected the objects.
+The three Leymebamba records UR006, UR009 and UR021 were already linked by [Gary Urton, especially figure 9 and table 2](https://dash.harvard.edu/entities/publication/73120378-bc10-6bd4-e053-0100007fdf3b). The [previous comparison](../leymebamba-rows/README.md) concerned twenty positions on UR006 and UR009. Here I use a different part of UR006 to locate the passage on UR021. I also test whether four recurring types of entry can be recognised elsewhere on UR006. I have not established priority for these tests or inspected the objects.
 
 ## Recovering four passages without the catalogue notes
 
@@ -21,7 +21,7 @@ I searched **all 21 runs of four successive loops** on UR006 against all 610 oth
 | 15 | 2 · 1 · 3 · 1 · 5 · 1 | 86–91 | 6/6 | 13 / 13 |
 | 16 | 6 · 1 · 5 · **1** · 5 · 1 · 1 · 11 · 35 · 20 | 122–130 | 9/10 | 86 / 96 |
 
-The only disagreement is **UR021 p125**. The catalogue itself questions whether a knot far below the units is an ending knot. Counting it as ten gives 11. The parallel predicts 1. The search found this position without masking it. This extends the [previous local check](leymebamba.md#a-third-record-and-a-second-uncertain-knot) using the same source data.
+The only disagreement is **UR021 p125**. The catalogue itself questions whether a knot far below the units is an ending knot. Counting it as ten gives 11. The parallel predicts 1. The search found this position without masking it. This extends the [previous local check](../leymebamba-rows/README.md#a-third-record-and-a-second-uncertain-knot) using the same source data.
 
 The notes for UR021 p28, p56–57 and p86 describe physical groupings consistent with the first three matches. The second grouping can include the unknotted p56 without changing its sum. The small one-unit side branches on the fifth entries of loops 13 and 16 have counterparts on UR021 p32 and p126. These physical details were omitted from the search score.
 
@@ -59,7 +59,7 @@ The notes may use a different counting convention or record an earlier transcrip
 
 ## Four recurring row types
 
-The [twenty-position alignment](leymebamba.md) makes it possible to compare all 24 rows on UR006. I labelled the first four rows A, B, C and D in catalogue order. The letters are shorthand for numerical patterns. There is no known pronunciation or name for any of them.
+The [twenty-position alignment](../leymebamba-rows/README.md) makes it possible to compare all 24 rows on UR006. I labelled the first four rows A, B, C and D in catalogue order. The letters are shorthand for numerical patterns. There is no known pronunciation or name for any of them.
 
 Two disjoint sets of observations give the same ordering in every group of four.
 
@@ -77,7 +77,7 @@ Two disjoint sets of observations give the same ordering in every group of four.
 
 For example, row 23 has a first loop value of 4, the highest of the final four. That identifies D. The blank at regular position 18 is on row 24, identifying A. **The last four rows look like the same cycle starting one place later.** An intentional shift, rearrangement, or other difference in the underlying entries could produce this pattern. It would be premature to move any cords or supply calendar dates.
 
-In rows 13–16 this gives another way to follow the [field that changes position](leymebamba.md#how-to-read-one-row). The moving value is largest in B in each of the first four groups. It is largest in D in the last two. Its value therefore does not serve as a constant identifier of any one row type. The earlier test also found it was rarely the sum of the four entries it passes.
+In rows 13–16 this gives another way to follow the [field that changes position](../leymebamba-rows/README.md#how-to-read-one-row). The moving value is largest in B in each of the first four groups. It is largest in D in the last two. Its value therefore does not serve as a constant identifier of any one row type. The earlier test also found it was rarely the sum of the four entries it passes.
 
 ### Testing the whole row
 
@@ -97,6 +97,6 @@ The [Field Guide entry for UR021](https://www.khipufieldguide.com/sketchbook/khi
 
 ## Reproduce
 
-Put [cycles.py](cycles.py) beside [khipu.db from OKR 2.1.0](https://raw.githubusercontent.com/khipulab/open-khipu-repository/1b9c8661f277c3764c7e3ec9935eeac3fbbe5970/data/khipu.db) and run `python cycles.py` with Python 3.11 or later. See the [checksum](README.md#reproduce). The script reads the database without changing it. UR006 is KH0242 and UR021 is KH0257.
+Put `khipu.db` from OKR 2.1.0 in [`data/`](../../data/README.md) and run `python studies/leymebamba-cycles/cycles.py` from the repository root with Python 3.11 or later. See the [checksum](../../data/README.md). The script reads the database without changing it. UR006 is KH0242 and UR021 is KH0257.
 
 For the sequence search only, a cord contributes the sum of its recorded knot values when positive, followed by its children recursively in recorded order. Reversing the main cord leaves that child order unchanged. The computer skips candidate windows with fewer than two exact passages because at least two of four must be exact under the two-substitution limit. It then checks every non-overlapping placement of the four passages in any order. For the cycle tests only, the twenty regular fields use the earlier colour rule that sets aside VR and blank, childless GG. All colours enter the account totals.

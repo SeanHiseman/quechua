@@ -81,6 +81,6 @@ For a linguistic interpretation, a stronger find would be a repeated group of si
 
 ## Reproduce
 
-Save [markers.py](markers.py) alongside the same two [pinned inputs and checksums](README.md#reproduce) used for the Ica study. Run `python markers.py` with Python 3.11 or later. No packages are required.
+Put both pinned inputs in [`data/`](../../data/README.md) and run `python studies/ica-markers/markers.py` from the repository root with Python 3.11 or later. No packages are required.
 
 The script reads [OKR 2.1.0](https://raw.githubusercontent.com/khipulab/open-khipu-repository/1b9c8661f277c3764c7e3ec9935eeac3fbbe5970/data/khipu.db), follows `pendant_from`, orders colour ranges by start position and sums only each cord's own recorded knot values. It checks [the 689 corpus master CSV](https://raw.githubusercontent.com/dariodemh/quipus/867b59078ca5014e2f3255983ee1936c08bab9b6/analisis/36_corpus_maestro/maestro_cuerdas.csv) for UR093 group membership, cue positions, branch parents and all positions reading 2, and for all 95 selected UR058 subsidiaries' colours, values and branching. It allows reversed order of twisted components and treats missing OKR totals as zero only for the CSV comparison. The two sources share underlying observations. I could not verify the observations against an independent physical transcription.

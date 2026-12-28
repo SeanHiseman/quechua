@@ -5,9 +5,9 @@ from itertools import combinations, groupby, product
 from pathlib import Path
 
 here = Path(__file__).resolve().parent
-db = here / "khipu.db"
+db = here.parents[1] / "data/khipu.db"
 if not db.exists():
-    db = next((here.parent / "datasets/open-khipu-repository-2.1.0").rglob(db.name))
+    db = next((here.parents[2] / "datasets/open-khipu-repository-2.1.0").rglob(db.name))
 con = sqlite3.connect(db.resolve().as_uri() + "?mode=ro", uri=True)
 roots, children = defaultdict(dict), defaultdict(list)
 pendants = []

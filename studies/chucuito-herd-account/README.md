@@ -74,11 +74,11 @@ With the proposed reassignment the closest full comparison gives 119/164 labels 
 
 ## Implications for the Santa and Ica readings
 
-**Deductions have several meanings.** Deaths account for 1,479 of the 27,816 animals in the listed deductions, about 5.3%. This is a share of reported removals during particular events. It is not an annual mortality rate. An attached cord that reconciles an account could represent a delivery or loss. The [Santa turnover bounds](openings.md) require no assumption about why units left.
+**Deductions have several meanings.** Deaths account for 1,479 of the 27,816 animals in the listed deductions, about 5.3%. This is a share of reported removals during particular events. It is not an annual mortality rate. An attached cord that reconciles an account could represent a delivery or loss. The [Santa turnover bounds](../santa-balances/README.md) require no assumption about why units left.
 
 Within each town and each of the two size or type labels, divide deaths by the sum of the two charges. The *carneros* share exceeds the *ovejas* share in 12/14 comparisons and in 5/6 where both accounts already balance. This is a reason to test differential losses if independent evidence for paired animal classes emerges. It does not establish such classes on UR089.
 
-**Rank can be regular even for named categories.** In all seven towns the initial amount rises in the order *carneros grandes*, *ovejas grandes*, *carneros pacos*, *ovejas pacos*. This holds after grouping accounts by town, even where they are separated in the text. It gives a concrete example of stable rank like the [four-field Ica pattern](README.md). Similar ranking alone cannot transfer the names to Ica.
+**Rank can be regular even for named categories.** In all seven towns the initial amount rises in the order *carneros grandes*, *ovejas grandes*, *carneros pacos*, *ovejas pacos*. This holds after grouping accounts by town, even where they are separated in the text. It gives a concrete example of stable rank like the [four-field Ica pattern](../ica-colour-pattern/README.md). Similar ranking alone cannot transfer the names to Ica.
 
 **Physical check.** I searched 42,558 unambiguous main-pendant positions across 686 catalogue identifiers for consecutive values within any one of the 28 accounts, using both groupings. No four-number run matched in catalogue order. Three triples matched, (18, 2, 3) twice and (17, 12, 21) once. The search excludes ambiguous ordinals, gaps, reversal, subsidiaries and alternative decimal readings. It supplies no physical identification.
 
@@ -88,7 +88,7 @@ Within each town and each of the two size or type labels, divide deaths by the s
 
 ## Reproduce
 
-Save [m_13.html](https://www.khipufieldguide.com/textosbook/recitations/m_13.html) as page source beside [chucuito.py](chucuito.py) and the [pinned master CSV](https://raw.githubusercontent.com/dariodemh/quipus/867b59078ca5014e2f3255983ee1936c08bab9b6/analisis/36_corpus_maestro/maestro_cuerdas.csv). Run `python chucuito.py` with Python 3.11 or later. The program reads the inputs locally. The HTML used here has SHA-256 `f2035375fcd0a4104c641cddaa466853a2bd134fb21727a7b3368b0d56fd5a06` with LF line endings.
+Save [m_13.html](https://www.khipufieldguide.com/textosbook/recitations/m_13.html) as page source in [`data/`](../../data/README.md), with the pinned master CSV. Then run `python studies/chucuito-herd-account/chucuito.py` from the repository root with Python 3.11 or later. The program reads the inputs locally. The HTML used here has SHA-256 `f2035375fcd0a4104c641cddaa466853a2bd134fb21727a7b3368b0d56fd5a06` with LF line endings.
 
 The 245 Spanish sentences agree with the local recitations CSV. The script uses the repeated royal custody phrase to locate the 28 opening quantities. It splits the two transactions in sentence 52 and reads the spelled-out number in 189 as 27. The English sentence numbers differ. The physical check takes `tipo=p`, `nivel=0` and consecutive unique p-numbers. No manuscript image or source transcription is redistributed.
 

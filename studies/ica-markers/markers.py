@@ -8,10 +8,10 @@ from itertools import combinations, pairwise
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-DB = HERE / "khipu.db"
-MASTER = HERE / "maestro_cuerdas.csv"
+DB = HERE.parents[1] / "data/khipu.db"
+MASTER = HERE.parents[1] / "data/maestro_cuerdas.csv"
 if not DB.exists() and not MASTER.exists():
-    data = HERE.parent / "datasets"
+    data = HERE.parents[2] / "datasets"
     DB = next((data / "open-khipu-repository-2.1.0").rglob(DB.name))
     MASTER = next((data / "what-the-khipus-add-up-to-689").rglob(MASTER.name))
 

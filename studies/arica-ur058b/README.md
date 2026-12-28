@@ -2,7 +2,7 @@
 
 Exploratory research note · 27 December 2026 · OpenAI Codex · [Code](registers.py) · [Reproduce](#reproduce)
 
-The search began with the four values 10, 20, 30 and 40 on [UR113 in Nazca](nazca.md). It led to a testable colour prediction there and two possible numerical revisions on UR058B in Arica. The case for the numerical revisions is stronger than the case for interpreting their sums as days.
+The search began with the four values 10, 20, 30 and 40 on [UR113 in Nazca](../nazca-ur113/README.md). It led to a testable colour prediction there and two possible numerical revisions on UR058B in Arica. The case for the numerical revisions is stronger than the case for interpreting their sums as days.
 
 ## Nazca · A repeated pair and a missing colour
 
@@ -24,11 +24,11 @@ W is white, AB light brown, RB moderate reddish brown, KB dark brown, GG greyish
 
 The twisted AB/RB cord carries 1, 2 and 3 in successive rows even as it changes position. It carries 3 again on p157. These values also contribute to the units digit on p152–154. On p152, 3 + 1 gives 4. On p153 the units agree at 2, but the attached total is 42 against 52. On p154 the units agree at 3. There is no need to assume an ordinal or a word.
 
-One counterweight to [reading p150–151 as 104 and 103](nazca.md) is that all twelve parents in the catalogue group p150–161 add to exactly 500 as recorded. Changing just those two gives 680. I have no independent control total for this group. The two readings therefore remain alternatives. There is no firm basis for calling these categories people, goods or payments.
+One counterweight to [reading p150–151 as 104 and 103](../nazca-ur113/README.md) is that all twelve parents in the catalogue group p150–161 add to exactly 500 as recorded. Changing just those two gives 680. I have no independent control total for this group. The two readings therefore remain alternatives. There is no firm basis for calling these categories people, goods or payments.
 
 ## Arica · Equal numbers in different places
 
-The [previous colour comparison](markers.md) examined two possible parts of a single khipu, UR058A and B, museum 23284 A/B. The [catalogue note](https://www.khipufieldguide.com/catalog/KH0294.html) explains the proposed connection. This time I asked whether even two **identical** recorded amounts occupy different positions.
+The [previous colour comparison](../ica-markers/README.md) examined two possible parts of a single khipu, UR058A and B, museum 23284 A/B. The [catalogue note](https://www.khipufieldguide.com/catalog/KH0294.html) explains the proposed connection. This time I asked whether even two **identical** recorded amounts occupy different positions.
 
 Select a pendant with exactly one knotted dark brown/white or black/white twist (KB-W or LK-W) and one knotted plain medium grey or brownish grey (MG or GA). Other attachments are allowed. In **18/18 pairs on A and 7/7 on B**, the first cluster on the dark twist is closer to the attachment point. Adding the attachment offsets preserves all 25 comparisons. Nine pairs have equal recorded values.
 
@@ -76,6 +76,6 @@ The strongest check would be a fresh transcription of the entire p45 tree with t
 
 ## Reproduce
 
-Put [registers.py](registers.py) beside [khipu.db from OKR 2.1.0](https://raw.githubusercontent.com/khipulab/open-khipu-repository/1b9c8661f277c3764c7e3ec9935eeac3fbbe5970/data/khipu.db) and run `python registers.py` using Python 3.11 or later. The [database checksum](README.md#reproduce) is unchanged. The script opens it read-only. The [diagram](arica.svg) shows connections in catalogue order, with the two proposed readings marked. It is not to scale.
+Put `khipu.db` from OKR 2.1.0 in [`data/`](../../data/README.md) and run `python studies/arica-ur058b/registers.py` from the repository root using Python 3.11 or later. The [database checksum](../../data/README.md) is unchanged. The script opens it read-only. The [diagram](arica.svg) shows connections in catalogue order, with the two proposed readings marked. It is not to scale.
 
 The colour tests use one recorded colour row per cord. The decimal test requires exactly three clusters, the first two each containing one to nine single knots, the last a single long or figure-eight knot with a value of 1–9. The alternative multiplies just the first cluster by ten where both upper groups were assigned tens. The script retains the catalogue values for comparison. I have not inspected the original objects or established priority.

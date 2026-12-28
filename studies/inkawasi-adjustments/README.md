@@ -70,7 +70,7 @@ A fresh reading should verify the parents of the 112 and 70 cords, then independ
 
 ## Did the named Chucuito accounts survive on cords?
 
-The [Chucuito study](chucuito.md) identified 28 accounts with two opening amounts and a series of named deductions. The Inkawasi comparison is a separate test of how amounts can be related across records. **No Chucuito name or livestock label has been transferred to Inkawasi.**
+The [Chucuito study](../chucuito-herd-account/README.md) identified 28 accounts with two opening amounts and a series of named deductions. The Inkawasi comparison is a separate test of how amounts can be related across records. **No Chucuito name or livestock label has been transferred to Inkawasi.**
 
 Ignoring order and group boundaries yields 30 object–account combinations across the 689-object master CSV, covering just six distinct accounts. For a stricter check, I rebuilt families from OKR parent IDs. In the master CSV, 219 UR270 rows list p158 as parent. OKR has at most four direct attachments on any UR270 cord.
 
@@ -86,6 +86,6 @@ The single unordered complete case is Yunguyo at Spanish sentence 107 on AS014 (
 
 ## Reproduce
 
-Save [physical.py](physical.py) and the pinned [OKR 2.1.0 khipu.db](https://raw.githubusercontent.com/khipulab/open-khipu-repository/1b9c8661f277c3764c7e3ec9935eeac3fbbe5970/data/khipu.db) together. Run `python physical.py` with Python 3.11 or later. For the Chucuito comparison also save [chucuito.py](chucuito.py) and its [two inputs](chucuito.md#reproduce), then run `python physical.py --chucuito`. The scripts use the standard library. Input checksums are in the [repository instructions](README.md#reproduce) and the Chucuito note.
+Put `khipu.db` from OKR 2.1.0 in [`data/`](../../data/README.md) and run `python studies/inkawasi-adjustments/physical.py` from the repository root with Python 3.11 or later. For the Chucuito comparison also add the [Chucuito inputs](../chucuito-herd-account/README.md#reproduce), then add `--chucuito` to the command. The scripts use the standard library. Input checksums are in the [repository instructions](../../data/README.md) and the Chucuito note.
 
 The comparison uses catalogue readings, including damaged ends, and sums the recorded knot values separately on each cord. The study is exploratory. I saw the examples before designing the checks. The alignment and proposed function need replication on independently read objects. I have not established priority.

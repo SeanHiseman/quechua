@@ -7,9 +7,9 @@ from itertools import pairwise
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-MASTER = HERE / "maestro_cuerdas.csv"
+MASTER = HERE.parents[1] / "data/maestro_cuerdas.csv"
 if not MASTER.exists():
-    MASTER = next((HERE.parent / "datasets/what-the-khipus-add-up-to-689").rglob(MASTER.name))
+    MASTER = next((HERE.parents[2] / "datasets/what-the-khipus-add-up-to-689").rglob(MASTER.name))
 
 # One-based row starts from Bonilla's p231_consenso, except UR090 (P102 colour cut).
 interleaved = [1, 8, 15, 22, 28, 34, 41, 48, 55, 62, 69, 76, 82, 89, 96, 103,
