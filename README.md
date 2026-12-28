@@ -29,6 +29,10 @@ Start with [the four-cord colour pattern](studies/ica-colour-pattern/README.md).
 - [Two possible hundreds on the Nazca khipu UR113](studies/nazca-ur113/README.md)
 - [How much is one group of knots worth?](studies/arica-ur058b/README.md)
 
+### Pachacamac and Huacho
+
+- [A recurring middle row and a possible lost 2 in the Berlin accounts](studies/berlin-three-rows/README.md)
+
 ### Inkawasi and Chucuito
 
 - [Two possible adjustment entries at Inkawasi](studies/inkawasi-adjustments/README.md)

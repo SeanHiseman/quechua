@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="868" viewBox="0 0 1080 868" role="img" aria-labelledby="title desc">
+<title id="title">Seven sets of three rows on AS175 and UR232</title>
+<desc id="desc">For every middle row field two is smaller on UR232 and field three is larger. None of the fourteen other rows has both changes. An asterisk marks a broken cord on either record.</desc>
+<style>text{font-family:Arial,sans-serif;text-anchor:middle;fill:#173447;font-variant-numeric:tabular-nums} .left{text-anchor:start} .bold{font-weight:bold} .note{fill:#51646d} .cell{font-size:21px} .row{font-size:17px;fill:#52656e} .mid .cell{font-weight:bold;fill:white} .mid .row{fill:#d0f6ed} .mid rect{fill:#126257} .side rect{fill:#e8eeef} .neg{fill:#963712} .zero{fill:#617781}</style>
+<rect width="1080" height="868" rx="14" fill="#fdfbf5"/>
+<text x="42" y="51" font-size="30" class="left bold">The middle row stands out in every set</text>
+<text x="42" y="88" class="left note" font-size="20">Each cell gives the amount on UR232 minus the corresponding amount on AS175.</text>
+<text x="42" y="117" class="left note" font-size="20">In the middle rows, field 2 always falls and field 3 always rises.</text>
+<text x="66" y="198" class="bold" font-size="17">Set</text>
+<text x="260" y="164" font-size="22" class="bold">First row</text>
+<text x="161" y="198" class="note" font-size="17">Row</text>
+<text x="259" y="198" class="note" font-size="17">Field 2</text>
+<text x="355" y="198" class="note" font-size="17">Field 3</text>
+<text x="66" y="253" font-size="21" class="bold">1</text>
+<g id="row1" class="side"><rect x="116" y="214" width="288" height="62" rx="8"/><text x="161" y="251" class="row">1</text><text x="259" y="253" class="cell neg">−4</text><text x="355" y="253" class="cell zero">0</text></g>
+<text x="66" y="326" font-size="21" class="bold">2</text>
+<g id="row4" class="side"><rect x="116" y="287" width="288" height="62" rx="8"/><text x="161" y="324" class="row">4</text><text x="259" y="326" class="cell neg">−5*</text><text x="355" y="326" class="cell zero">0</text></g>
+<text x="66" y="399" font-size="21" class="bold">3</text>
+<g id="row7" class="side"><rect x="116" y="360" width="288" height="62" rx="8"/><text x="161" y="397" class="row">7</text><text x="259" y="399" class="cell neg">−5</text><text x="355" y="399" class="cell zero">0</text></g>
+<text x="66" y="472" font-size="21" class="bold">4</text>
+<g id="row10" class="side"><rect x="116" y="433" width="288" height="62" rx="8"/><text x="161" y="470" class="row">10</text><text x="259" y="472" class="cell zero">0</text><text x="355" y="472" class="cell pos">+2*</text></g>
+<text x="66" y="545" font-size="21" class="bold">5</text>
+<g id="row13" class="side"><rect x="116" y="506" width="288" height="62" rx="8"/><text x="161" y="543" class="row">13</text><text x="259" y="545" class="cell zero">0</text><text x="355" y="545" class="cell zero">0*</text></g>
+<text x="66" y="618" font-size="21" class="bold">6</text>
+<g id="row16" class="side"><rect x="116" y="579" width="288" height="62" rx="8"/><text x="161" y="616" class="row">16</text><text x="259" y="618" class="cell neg">−9*</text><text x="355" y="618" class="cell zero">0</text></g>
+<text x="66" y="691" font-size="21" class="bold">7</text>
+<g id="row19" class="side"><rect x="116" y="652" width="288" height="62" rx="8"/><text x="161" y="689" class="row">19</text><text x="259" y="691" class="cell neg">−20</text><text x="355" y="691" class="cell zero">0</text></g>
+<text x="570" y="164" font-size="22" class="bold">Middle row</text>
+<text x="471" y="198" class="note" font-size="17">Row</text>
+<text x="569" y="198" class="note" font-size="17">Field 2</text>
+<text x="665" y="198" class="note" font-size="17">Field 3</text>
+<g id="row2" class="mid"><rect x="426" y="214" width="288" height="62" rx="8"/><text x="471" y="251" class="row">2</text><text x="569" y="253" class="cell neg">−1</text><text x="665" y="253" class="cell pos">+10</text></g>
+<g id="row5" class="mid"><rect x="426" y="287" width="288" height="62" rx="8"/><text x="471" y="324" class="row">5</text><text x="569" y="326" class="cell neg">−5</text><text x="665" y="326" class="cell pos">+23</text></g>
+<g id="row8" class="mid"><rect x="426" y="360" width="288" height="62" rx="8"/><text x="471" y="397" class="row">8</text><text x="569" y="399" class="cell neg">−7</text><text x="665" y="399" class="cell pos">+12</text></g>
+<g id="row11" class="mid"><rect x="426" y="433" width="288" height="62" rx="8"/><text x="471" y="470" class="row">11</text><text x="569" y="472" class="cell neg">−3</text><text x="665" y="472" class="cell pos">+22</text></g>
+<g id="row14" class="mid"><rect x="426" y="506" width="288" height="62" rx="8"/><text x="471" y="543" class="row">14</text><text x="569" y="545" class="cell neg">−1</text><text x="665" y="545" class="cell pos">+10</text></g>
+<g id="row17" class="mid"><rect x="426" y="579" width="288" height="62" rx="8"/><text x="471" y="616" class="row">17</text><text x="569" y="618" class="cell neg">−5</text><text x="665" y="618" class="cell pos">+12</text></g>
+<g id="row20" class="mid"><rect x="426" y="652" width="288" height="62" rx="8"/><text x="471" y="689" class="row">20</text><text x="569" y="691" class="cell neg">−20</text><text x="665" y="691" class="cell pos">+16*</text></g>
+<text x="880" y="164" font-size="22" class="bold">Last row</text>
+<text x="781" y="198" class="note" font-size="17">Row</text>
+<text x="879" y="198" class="note" font-size="17">Field 2</text>
+<text x="975" y="198" class="note" font-size="17">Field 3</text>
+<g id="row3" class="side"><rect x="736" y="214" width="288" height="62" rx="8"/><text x="781" y="251" class="row">3</text><text x="879" y="253" class="cell zero">0</text><text x="975" y="253" class="cell neg">−90</text></g>
+<g id="row6" class="side"><rect x="736" y="287" width="288" height="62" rx="8"/><text x="781" y="324" class="row">6</text><text x="879" y="326" class="cell pos">+10</text><text x="975" y="326" class="cell zero">0</text></g>
+<g id="row9" class="side"><rect x="736" y="360" width="288" height="62" rx="8"/><text x="781" y="397" class="row">9</text><text x="879" y="399" class="cell zero">0</text><text x="975" y="399" class="cell zero">0</text></g>
+<g id="row12" class="side"><rect x="736" y="433" width="288" height="62" rx="8"/><text x="781" y="470" class="row">12</text><text x="879" y="472" class="cell pos">+10</text><text x="975" y="472" class="cell zero">0</text></g>
+<g id="row15" class="side"><rect x="736" y="506" width="288" height="62" rx="8"/><text x="781" y="543" class="row">15</text><text x="879" y="545" class="cell zero">0</text><text x="975" y="545" class="cell zero">0</text></g>
+<g id="row18" class="side"><rect x="736" y="579" width="288" height="62" rx="8"/><text x="781" y="616" class="row">18</text><text x="879" y="618" class="cell zero">0</text><text x="975" y="618" class="cell zero">0</text></g>
+<g id="row21" class="side"><rect x="736" y="652" width="288" height="62" rx="8"/><text x="781" y="689" class="row">21</text><text x="879" y="691" class="cell zero">0</text><text x="975" y="691" class="cell zero">0</text></g>
+<path d="M42 737h994" stroke="#c6cecf" stroke-width="1.5"/>
+<text x="42" y="771" font-size="18" class="left">* At least one cord in this comparison is broken. Six complete middle rows show both changes.</text>
+<text x="42" y="807" font-size="17" class="left note">Row 1 pairs UR232 group 1 with AS175 group 25. The two amounts are measured in recorded knot values.</text>
+<text x="42" y="836" font-size="16" class="left note">Open Khipu Repository 2.1.0  ·  KH0469 and KH0192  ·  Main pendants only</text></svg>
