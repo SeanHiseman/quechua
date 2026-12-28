@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="976" viewBox="0 0 1080 976" role="img" aria-labelledby="title desc">
+<title id="title">Atarco · Two layouts for seventy entries</title>
+<desc id="desc">Each cell compares a value on UR028 with its counterpart on UR029. Of the twelve dark side cords on UR028, eleven mark a difference of plus one. The remaining main knot is unidentified.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#142f40;text-anchor:middle;font-variant-numeric:tabular-nums} .start{text-anchor:start} .muted{fill:#506173} .bold{font-weight:700} .same rect{fill:#e9eef1} .diff rect{fill:#ffe4cb} .diff text{fill:#852e09} .kb rect{fill:#00655f} .kb text{fill:white;font-weight:700} .open rect{fill:#fff;stroke:#00655f;stroke-width:2;stroke-dasharray:6 4} .open text{fill:#00655f;font-weight:700}</style>
+<rect width="1080" height="976" fill="#fcfbf7"/>
+<text x="36" y="48" font-size="29" class="start bold">Atarco   /   Two layouts for seventy entries</text>
+<text x="36" y="83" font-size="19" class="start muted">Each cell reads UR028 → UR029. The arrow compares values and does not imply a date order.</text>
+<g class="same"><rect x="36" y="109" width="33" height="22" rx="4"/></g><text x="80" y="126" class="start" font-size="18">Equal</text>
+<g class="diff"><rect x="177" y="109" width="33" height="22" rx="4"/></g><text x="221" y="126" class="start" font-size="18">Other difference</text>
+<g class="kb"><rect x="435" y="109" width="33" height="22" rx="4"/></g><text x="479" y="126" class="start" font-size="18">Dark side cord</text>
+<g class="open"><rect x="692" y="109" width="33" height="22" rx="4"/></g><text x="736" y="126" class="start" font-size="18">Dark cord, unknown value</text>
+<text x="64" y="176" font-size="17" class="muted bold">Group</text>
+<text x="172" y="176" font-size="17" class="muted bold">UR028</text>
+<text x="279" y="176" font-size="17" class="muted bold">Colour</text>
+<text x="405" y="176" font-size="17" class="muted bold">Slot 1</text>
+<text x="545" y="176" font-size="17" class="muted bold">Slot 2</text>
+<text x="685" y="176" font-size="17" class="muted bold">Slot 3</text>
+<text x="825" y="176" font-size="17" class="muted bold">Slot 4</text>
+<text x="965" y="176" font-size="17" class="muted bold">Slot 5</text>
+<path d="M30 184H1042" stroke="#c9d0d4"/><text x="64" y="241" font-size="24" class="bold">1</text>
+<text x="172" y="216" font-size="18">p5–9</text><text x="279" y="216" font-size="18" class="bold">AB</text>
+<g id="p5" class="diff"><title>UR028 p5 and UR029 p1 (AB)</title><rect x="339" y="191" width="132" height="38" rx="6"/><text x="405" y="217" font-size="22">6 → 7</text></g>
+<g id="p6" class="same"><title>UR028 p6 and UR029 p2 (AB)</title><rect x="479" y="191" width="132" height="38" rx="6"/><text x="545" y="217" font-size="22">2 → 2</text></g>
+<g id="p7" class="kb"><title>UR028 p7 and UR029 p3 (AB)</title><rect x="619" y="191" width="132" height="38" rx="6"/><text x="685" y="217" font-size="22">1 → 2</text></g>
+<g id="p8" class="same"><title>UR028 p8 and UR029 p4 (AB)</title><rect x="759" y="191" width="132" height="38" rx="6"/><text x="825" y="217" font-size="22">2 → 2</text></g>
+<g id="p9" class="same"><title>UR028 p9 and UR029 p5 (AB)</title><rect x="899" y="191" width="132" height="38" rx="6"/><text x="965" y="217" font-size="22">0 → 0</text></g>
+<text x="172" y="259" font-size="18">p10–14</text><text x="279" y="259" font-size="18" class="bold">MB</text>
+<g id="p10" class="diff"><title>UR028 p10 and UR029 p1 (MB)</title><rect x="339" y="234" width="132" height="38" rx="6"/><text x="405" y="260" font-size="22">2 → 4</text></g>
+<g id="p11" class="diff"><title>UR028 p11 and UR029 p2 (MB)</title><rect x="479" y="234" width="132" height="38" rx="6"/><text x="545" y="260" font-size="22">2 → 1</text></g>
+<g id="p12" class="same"><title>UR028 p12 and UR029 p3 (MB)</title><rect x="619" y="234" width="132" height="38" rx="6"/><text x="685" y="260" font-size="22">2 → 2</text></g>
+<g id="p13" class="same"><title>UR028 p13 and UR029 p4 (MB)</title><rect x="759" y="234" width="132" height="38" rx="6"/><text x="825" y="260" font-size="22">1 → 1</text></g>
+<g id="p14" class="same"><title>UR028 p14 and UR029 p5 (MB)</title><rect x="899" y="234" width="132" height="38" rx="6"/><text x="965" y="260" font-size="22">0 → 0</text></g>
+<path d="M30 282H1042" stroke="#c9d0d4"/><text x="64" y="339" font-size="24" class="bold">2</text>
+<text x="172" y="314" font-size="18">p15–19</text><text x="279" y="314" font-size="18" class="bold">AB</text>
+<g id="p15" class="same"><title>UR028 p15 and UR029 p6 (AB)</title><rect x="339" y="289" width="132" height="38" rx="6"/><text x="405" y="315" font-size="22">2 → 2</text></g>
+<g id="p16" class="diff"><title>UR028 p16 and UR029 p7 (AB)</title><rect x="479" y="289" width="132" height="38" rx="6"/><text x="545" y="315" font-size="22">1 → 2</text></g>
+<g id="p17" class="same"><title>UR028 p17 and UR029 p8 (AB)</title><rect x="619" y="289" width="132" height="38" rx="6"/><text x="685" y="315" font-size="22">2 → 2</text></g>
+<g id="p18" class="same"><title>UR028 p18 and UR029 p9 (AB)</title><rect x="759" y="289" width="132" height="38" rx="6"/><text x="825" y="315" font-size="22">2 → 2</text></g>
+<g id="p19" class="kb"><title>UR028 p19 and UR029 p10 (AB)</title><rect x="899" y="289" width="132" height="38" rx="6"/><text x="965" y="315" font-size="22">2 → 3</text></g>
+<text x="172" y="357" font-size="18">p20–24</text><text x="279" y="357" font-size="18" class="bold">MB</text>
+<g id="p20" class="same"><title>UR028 p20 and UR029 p6 (MB)</title><rect x="339" y="332" width="132" height="38" rx="6"/><text x="405" y="358" font-size="22">0 → 0</text></g>
+<g id="p21" class="same"><title>UR028 p21 and UR029 p7 (MB)</title><rect x="479" y="332" width="132" height="38" rx="6"/><text x="545" y="358" font-size="22">1 → 1</text></g>
+<g id="p22" class="same"><title>UR028 p22 and UR029 p8 (MB)</title><rect x="619" y="332" width="132" height="38" rx="6"/><text x="685" y="358" font-size="22">0 → 0</text></g>
+<g id="p23" class="same"><title>UR028 p23 and UR029 p9 (MB)</title><rect x="759" y="332" width="132" height="38" rx="6"/><text x="825" y="358" font-size="22">0 → 0</text></g>
+<g id="p24" class="diff"><title>UR028 p24 and UR029 p10 (MB)</title><rect x="899" y="332" width="132" height="38" rx="6"/><text x="965" y="358" font-size="22">3 → 5</text></g>
+<path d="M30 380H1042" stroke="#c9d0d4"/><text x="64" y="437" font-size="24" class="bold">3</text>
+<text x="172" y="412" font-size="18">p25–29</text><text x="279" y="412" font-size="18" class="bold">AB</text>
+<g id="p25" class="open"><title>UR028 p25 and UR029 p11 (AB)</title><rect x="339" y="387" width="132" height="38" rx="6"/><text x="405" y="413" font-size="22">? → 5</text></g>
+<g id="p26" class="same"><title>UR028 p26 and UR029 p12 (AB)</title><rect x="479" y="387" width="132" height="38" rx="6"/><text x="545" y="413" font-size="22">1 → 1</text></g>
+<g id="p27" class="same"><title>UR028 p27 and UR029 p13 (AB)</title><rect x="619" y="387" width="132" height="38" rx="6"/><text x="685" y="413" font-size="22">1 → 1</text></g>
+<g id="p28" class="same"><title>UR028 p28 and UR029 p14 (AB)</title><rect x="759" y="387" width="132" height="38" rx="6"/><text x="825" y="413" font-size="22">1 → 1</text></g>
+<g id="p29" class="same"><title>UR028 p29 and UR029 p15 (AB)</title><rect x="899" y="387" width="132" height="38" rx="6"/><text x="965" y="413" font-size="22">2 → 2</text></g>
+<text x="172" y="455" font-size="18">p30–34</text><text x="279" y="455" font-size="18" class="bold">MB</text>
+<g id="p30" class="same"><title>UR028 p30 and UR029 p11 (MB)</title><rect x="339" y="430" width="132" height="38" rx="6"/><text x="405" y="456" font-size="22">0 → 0</text></g>
+<g id="p31" class="same"><title>UR028 p31 and UR029 p12 (MB)</title><rect x="479" y="430" width="132" height="38" rx="6"/><text x="545" y="456" font-size="22">0 → 0</text></g>
+<g id="p32" class="same"><title>UR028 p32 and UR029 p13 (MB)</title><rect x="619" y="430" width="132" height="38" rx="6"/><text x="685" y="456" font-size="22">2 → 2</text></g>
+<g id="p33" class="diff"><title>UR028 p33 and UR029 p14 (MB)</title><rect x="759" y="430" width="132" height="38" rx="6"/><text x="825" y="456" font-size="22">0 → 1</text></g>
+<g id="p34" class="same"><title>UR028 p34 and UR029 p15 (MB)</title><rect x="899" y="430" width="132" height="38" rx="6"/><text x="965" y="456" font-size="22">1 → 1</text></g>
+<path d="M30 478H1042" stroke="#c9d0d4"/><text x="64" y="535" font-size="24" class="bold">4</text>
+<text x="172" y="510" font-size="18">p36–40</text><text x="279" y="510" font-size="18" class="bold">AB</text>
+<g id="p36" class="kb"><title>UR028 p36 and UR029 p16 (AB)</title><rect x="339" y="485" width="132" height="38" rx="6"/><text x="405" y="511" font-size="22">3 → 4</text></g>
+<g id="p37" class="same"><title>UR028 p37 and UR029 p17 (AB)</title><rect x="479" y="485" width="132" height="38" rx="6"/><text x="545" y="511" font-size="22">1 → 1</text></g>
+<g id="p38" class="same"><title>UR028 p38 and UR029 p18 (AB)</title><rect x="619" y="485" width="132" height="38" rx="6"/><text x="685" y="511" font-size="22">1 → 1</text></g>
+<g id="p39" class="kb"><title>UR028 p39 and UR029 p19 (AB)</title><rect x="759" y="485" width="132" height="38" rx="6"/><text x="825" y="511" font-size="22">0 → 1</text></g>
+<g id="p40" class="same"><title>UR028 p40 and UR029 p20 (AB)</title><rect x="899" y="485" width="132" height="38" rx="6"/><text x="965" y="511" font-size="22">1 → 1</text></g>
+<text x="172" y="553" font-size="18">p41–45</text><text x="279" y="553" font-size="18" class="bold">MB</text>
+<g id="p41" class="same"><title>UR028 p41 and UR029 p16 (MB)</title><rect x="339" y="528" width="132" height="38" rx="6"/><text x="405" y="554" font-size="22">1 → 1</text></g>
+<g id="p42" class="kb"><title>UR028 p42 and UR029 p17 (MB)</title><rect x="479" y="528" width="132" height="38" rx="6"/><text x="545" y="554" font-size="22">3 → 4</text></g>
+<g id="p43" class="same"><title>UR028 p43 and UR029 p18 (MB)</title><rect x="619" y="528" width="132" height="38" rx="6"/><text x="685" y="554" font-size="22">2 → 2</text></g>
+<g id="p44" class="same"><title>UR028 p44 and UR029 p19 (MB)</title><rect x="759" y="528" width="132" height="38" rx="6"/><text x="825" y="554" font-size="22">0 → 0</text></g>
+<g id="p45" class="same"><title>UR028 p45 and UR029 p20 (MB)</title><rect x="899" y="528" width="132" height="38" rx="6"/><text x="965" y="554" font-size="22">0 → 0</text></g>
+<path d="M30 576H1042" stroke="#c9d0d4"/><text x="64" y="633" font-size="24" class="bold">5</text>
+<text x="172" y="608" font-size="18">p46–50</text><text x="279" y="608" font-size="18" class="bold">AB</text>
+<g id="p46" class="same"><title>UR028 p46 and UR029 p21 (AB)</title><rect x="339" y="583" width="132" height="38" rx="6"/><text x="405" y="609" font-size="22">0 → 0</text></g>
+<g id="p47" class="same"><title>UR028 p47 and UR029 p22 (AB)</title><rect x="479" y="583" width="132" height="38" rx="6"/><text x="545" y="609" font-size="22">3 → 3</text></g>
+<g id="p48" class="same"><title>UR028 p48 and UR029 p23 (AB)</title><rect x="619" y="583" width="132" height="38" rx="6"/><text x="685" y="609" font-size="22">1 → 1</text></g>
+<g id="p49" class="same"><title>UR028 p49 and UR029 p24 (AB)</title><rect x="759" y="583" width="132" height="38" rx="6"/><text x="825" y="609" font-size="22">1 → 1</text></g>
+<g id="p50" class="diff"><title>UR028 p50 and UR029 p25 (AB)</title><rect x="899" y="583" width="132" height="38" rx="6"/><text x="965" y="609" font-size="22">2 → 3</text></g>
+<text x="172" y="651" font-size="18">p51–55</text><text x="279" y="651" font-size="18" class="bold">MB</text>
+<g id="p51" class="same"><title>UR028 p51 and UR029 p21 (MB)</title><rect x="339" y="626" width="132" height="38" rx="6"/><text x="405" y="652" font-size="22">1 → 1</text></g>
+<g id="p52" class="same"><title>UR028 p52 and UR029 p22 (MB)</title><rect x="479" y="626" width="132" height="38" rx="6"/><text x="545" y="652" font-size="22">1 → 1</text></g>
+<g id="p53" class="same"><title>UR028 p53 and UR029 p23 (MB)</title><rect x="619" y="626" width="132" height="38" rx="6"/><text x="685" y="652" font-size="22">1 → 1</text></g>
+<g id="p54" class="diff"><title>UR028 p54 and UR029 p24 (MB)</title><rect x="759" y="626" width="132" height="38" rx="6"/><text x="825" y="652" font-size="22">1 → 2</text></g>
+<g id="p55" class="diff"><title>UR028 p55 and UR029 p25 (MB)</title><rect x="899" y="626" width="132" height="38" rx="6"/><text x="965" y="652" font-size="22">0 → 1</text></g>
+<path d="M30 674H1042" stroke="#c9d0d4"/><text x="64" y="731" font-size="24" class="bold">6</text>
+<text x="172" y="706" font-size="18">p57–61</text><text x="279" y="706" font-size="18" class="bold">AB</text>
+<g id="p57" class="same"><title>UR028 p57 and UR029 p26 (AB)</title><rect x="339" y="681" width="132" height="38" rx="6"/><text x="405" y="707" font-size="22">1 → 1</text></g>
+<g id="p58" class="kb"><title>UR028 p58 and UR029 p27 (AB)</title><rect x="479" y="681" width="132" height="38" rx="6"/><text x="545" y="707" font-size="22">1 → 2</text></g>
+<g id="p59" class="same"><title>UR028 p59 and UR029 p28 (AB)</title><rect x="619" y="681" width="132" height="38" rx="6"/><text x="685" y="707" font-size="22">0 → 0</text></g>
+<g id="p60" class="same"><title>UR028 p60 and UR029 p29 (AB)</title><rect x="759" y="681" width="132" height="38" rx="6"/><text x="825" y="707" font-size="22">1 → 1</text></g>
+<g id="p61" class="same"><title>UR028 p61 and UR029 p30 (AB)</title><rect x="899" y="681" width="132" height="38" rx="6"/><text x="965" y="707" font-size="22">2 → 2</text></g>
+<text x="172" y="749" font-size="18">p62–66</text><text x="279" y="749" font-size="18" class="bold">MB</text>
+<g id="p62" class="same"><title>UR028 p62 and UR029 p26 (MB)</title><rect x="339" y="724" width="132" height="38" rx="6"/><text x="405" y="750" font-size="22">3 → 3</text></g>
+<g id="p63" class="kb"><title>UR028 p63 and UR029 p27 (MB)</title><rect x="479" y="724" width="132" height="38" rx="6"/><text x="545" y="750" font-size="22">3 → 4</text></g>
+<g id="p64" class="same"><title>UR028 p64 and UR029 p28 (MB)</title><rect x="619" y="724" width="132" height="38" rx="6"/><text x="685" y="750" font-size="22">2 → 2</text></g>
+<g id="p65" class="same"><title>UR028 p65 and UR029 p29 (MB)</title><rect x="759" y="724" width="132" height="38" rx="6"/><text x="825" y="750" font-size="22">3 → 3</text></g>
+<g id="p66" class="diff"><title>UR028 p66 and UR029 p30 (MB)</title><rect x="899" y="724" width="132" height="38" rx="6"/><text x="965" y="750" font-size="22">4 → 5</text></g>
+<path d="M30 772H1042" stroke="#c9d0d4"/><text x="64" y="829" font-size="24" class="bold">7</text>
+<text x="172" y="804" font-size="18">p67–71</text><text x="279" y="804" font-size="18" class="bold">AB</text>
+<g id="p67" class="diff"><title>UR028 p67 and UR029 p31 (AB)</title><rect x="339" y="779" width="132" height="38" rx="6"/><text x="405" y="805" font-size="22">4 → 2</text></g>
+<g id="p68" class="same"><title>UR028 p68 and UR029 p32 (AB)</title><rect x="479" y="779" width="132" height="38" rx="6"/><text x="545" y="805" font-size="22">2 → 2</text></g>
+<g id="p69" class="kb"><title>UR028 p69 and UR029 p33 (AB)</title><rect x="619" y="779" width="132" height="38" rx="6"/><text x="685" y="805" font-size="22">1 → 2</text></g>
+<g id="p70" class="same"><title>UR028 p70 and UR029 p34 (AB)</title><rect x="759" y="779" width="132" height="38" rx="6"/><text x="825" y="805" font-size="22">2 → 2</text></g>
+<g id="p71" class="same"><title>UR028 p71 and UR029 p35 (AB)</title><rect x="899" y="779" width="132" height="38" rx="6"/><text x="965" y="805" font-size="22">0 → 0</text></g>
+<text x="172" y="847" font-size="18">p72–76</text><text x="279" y="847" font-size="18" class="bold">MB</text>
+<g id="p72" class="same"><title>UR028 p72 and UR029 p31 (MB)</title><rect x="339" y="822" width="132" height="38" rx="6"/><text x="405" y="848" font-size="22">1 → 1</text></g>
+<g id="p73" class="kb"><title>UR028 p73 and UR029 p32 (MB)</title><rect x="479" y="822" width="132" height="38" rx="6"/><text x="545" y="848" font-size="22">3 → 4</text></g>
+<g id="p74" class="same"><title>UR028 p74 and UR029 p33 (MB)</title><rect x="619" y="822" width="132" height="38" rx="6"/><text x="685" y="848" font-size="22">0 → 0</text></g>
+<g id="p75" class="kb"><title>UR028 p75 and UR029 p34 (MB)</title><rect x="759" y="822" width="132" height="38" rx="6"/><text x="825" y="848" font-size="22">3 → 4</text></g>
+<g id="p76" class="kb"><title>UR028 p76 and UR029 p35 (MB)</title><rect x="899" y="822" width="132" height="38" rx="6"/><text x="965" y="848" font-size="22">2 → 3</text></g>
+<text x="36" y="903" class="start bold" font-size="19">All 11 readable entries with a dark side cord rise by one. Seven unmarked entries do too.</text>
+<text x="36" y="936" class="start muted" font-size="17">UR029 pendants run from 1 to 35 across the seven groups. AB is the pendant and MB its medium-brown branch total.</text>
+<text x="36" y="960" class="start muted" font-size="15">Open Khipu Repository 2.1.0 · KH0263 and KH0264 · Raw values shown except for the unidentified knot on UR028 p25.</text>
+</svg>

@@ -25,6 +25,7 @@ Start with [the four-cord colour pattern](studies/ica-colour-pattern/README.md).
 
 ### Nazca and Arica
 
+- [Seventy paired entries and a dark side cord at Atarco](studies/atarco-paired-entries/README.md)
 - [Two possible hundreds on the Nazca khipu UR113](studies/nazca-ur113/README.md)
 - [How much is one group of knots worth?](studies/arica-ur058b/README.md)
 
