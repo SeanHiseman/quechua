@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="812" viewBox="0 0 1140 812" role="img" aria-labelledby="title desc">
+<title id="title">UR005 · Reading eight pairs of pendants</title>
+<desc id="desc">The dark circles on the left and right give the same column sums. Six lower knots on the left, shown as orange squares, add seven. Vertical distances are measured in centimetres.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#182f3a;text-anchor:middle} .left{text-anchor:start} .muted{fill:#53686d} .bold{font-weight:700} .num{fill:#fff;font-size:14px;font-weight:bold}</style>
+<rect width="1140" height="812" rx="14" fill="#fbfaf6"/>
+<text x="42" y="47" font-size="27" class="left bold">UR005   /   Eight matching amounts</text>
+<text x="42" y="80" font-size="18" class="left muted">Compare the same column on both sides. Each symbol shows the recorded value of one knot group.</text>
+<text x="316" y="123" font-size="20" class="bold">First eight pendants</text>
+<text x="853" y="123" font-size="20" class="bold">Following eight pendants</text>
+<text x="42" y="155" class="muted" font-size="15">cm</text>
+<path d="M75 180h482 M612 180h482" stroke="#766245" stroke-width="4"/><text x="42" y="185" font-size="15" class="muted">0</text>
+<path d="M75 235h482 M612 235h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="240" font-size="15" class="muted">5</text>
+<path d="M75 290h482 M612 290h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="295" font-size="15" class="muted">10</text>
+<path d="M75 345h482 M612 345h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="350" font-size="15" class="muted">15</text>
+<path d="M75 400h482 M612 400h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="405" font-size="15" class="muted">20</text>
+<path d="M75 455h482 M612 455h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="460" font-size="15" class="muted">25</text>
+<path d="M75 510h482 M612 510h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="515" font-size="15" class="muted">30</text>
+<path d="M75 565h482 M612 565h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="570" font-size="15" class="muted">35</text>
+<path d="M75 620h482 M612 620h482" stroke="#dde2dd" stroke-width="1"/><text x="42" y="625" font-size="15" class="muted">40</text>
+<g id="p1"><text x="106" y="162" class="bold" font-size="16">1</text><path d="M106 180V625.5" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(106 317.5)"><title>p1 · 12.5 cm · 10</title><circle r="10.5" fill="#175963"/><text y="5" class="num">10</text></g>
+<g transform="translate(106 488)"><title>p1 · 28 cm · 8</title><circle r="10.5" fill="#175963"/><text y="5" class="num">8</text></g>
+<g transform="translate(106 537.5)"><title>p1 · 32.5 cm · 2</title><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#b64920"/><text y="5" class="num">2</text></g>
+</g>
+<g id="p2"><text x="166" y="162" class="bold" font-size="16">2</text><path d="M166 180V532" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(166 290)"><title>p2 · 10 cm · 10</title><circle r="10.5" fill="#175963"/><text y="5" class="num">10</text></g>
+<g transform="translate(166 405.5)"><title>p2 · 20.5 cm · 4</title><circle r="10.5" fill="#175963"/><text y="5" class="num">4</text></g>
+<g transform="translate(166 444)"><title>p2 · 24 cm · 1</title><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#b64920"/><text y="5" class="num">1</text></g>
+</g>
+<g id="p3"><text x="226" y="162" class="bold" font-size="16">3</text><path d="M226 180V433" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(226 290)"><title>p3 · 10 cm · 10</title><circle r="10.5" fill="#175963"/><text y="5" class="num">10</text></g>
+<g transform="translate(226 383.5)"><title>p3 · 18.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(226 405.5)"><title>p3 · 20.5 cm · 1</title><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#b64920"/><text y="5" class="num">1</text></g>
+</g>
+<g id="p4"><text x="286" y="162" class="bold" font-size="16">4</text><path d="M286 180V499" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(286 394.5)"><title>p4 · 19.5 cm · 7</title><circle r="10.5" fill="#175963"/><text y="5" class="num">7</text></g>
+<g transform="translate(286 433)"><title>p4 · 23 cm · 1</title><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#b64920"/><text y="5" class="num">1</text></g>
+</g>
+<g id="p5"><text x="346" y="162" class="bold" font-size="16">5</text><path d="M346 180V466" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(346 273.5)"><title>p5 · 8.5 cm · 10</title><circle r="10.5" fill="#175963"/><text y="5" class="num">10</text></g>
+<g transform="translate(346 378)"><title>p5 · 18 cm · 6</title><circle r="10.5" fill="#175963"/><text y="5" class="num">6</text></g>
+<g transform="translate(346 405.5)"><title>p5 · 20.5 cm · 1</title><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#b64920"/><text y="5" class="num">1</text></g>
+</g>
+<g id="p6"><text x="406" y="162" class="bold" font-size="16">6</text><path d="M406 180V625.5" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(406 284.5)"><title>p6 · 9.5 cm · 10</title><circle r="10.5" fill="#175963"/><text y="5" class="num">10</text></g>
+<g transform="translate(406 383.5)"><title>p6 · 18.5 cm · 6</title><circle r="10.5" fill="#175963"/><text y="5" class="num">6</text></g>
+</g>
+<g id="p7"><text x="466" y="162" class="bold" font-size="16">7</text><path d="M466 180V592.5" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(466 284.5)"><title>p7 · 9.5 cm · 10</title><circle r="10.5" fill="#175963"/><text y="5" class="num">10</text></g>
+<g transform="translate(466 394.5)"><title>p7 · 19.5 cm · 5</title><circle r="10.5" fill="#175963"/><text y="5" class="num">5</text></g>
+<g transform="translate(466 422)"><title>p7 · 22 cm · 1</title><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#b64920"/><text y="5" class="num">1</text></g>
+</g>
+<g id="p8"><text x="526" y="162" class="bold" font-size="16">8</text><path d="M526 180V477" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(526 372.5)"><title>p8 · 17.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+</g>
+<g id="p9"><text x="643" y="162" class="bold" font-size="16">9</text><path d="M643 180V537.5" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(643 224)"><title>p9 · 4 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(643 295.5)"><title>p9 · 10.5 cm · 5</title><circle r="10.5" fill="#175963"/><text y="5" class="num">5</text></g>
+<g transform="translate(643 361.5)"><title>p9 · 16.5 cm · 5</title><circle r="10.5" fill="#175963"/><text y="5" class="num">5</text></g>
+<g transform="translate(643 427.5)"><title>p9 · 22.5 cm · 5</title><circle r="10.5" fill="#175963"/><text y="5" class="num">5</text></g>
+</g>
+<g id="p10"><text x="703" y="162" class="bold" font-size="16">10</text><path d="M703 180V521" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(703 224)"><title>p10 · 4 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(703 295.5)"><title>p10 · 10.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(703 356)"><title>p10 · 16 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(703 416.5)"><title>p10 · 21.5 cm · 5</title><circle r="10.5" fill="#175963"/><text y="5" class="num">5</text></g>
+</g>
+<g id="p11"><text x="763" y="162" class="bold" font-size="16">11</text><path d="M763 180V532" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(763 229.5)"><title>p11 · 4.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(763 295.5)"><title>p11 · 10.5 cm · 2</title><circle r="10.5" fill="#175963"/><text y="5" class="num">2</text></g>
+<g transform="translate(763 356)"><title>p11 · 16 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(763 416.5)"><title>p11 · 21.5 cm · 5</title><circle r="10.5" fill="#175963"/><text y="5" class="num">5</text></g>
+</g>
+<g id="p12"><text x="823" y="162" class="bold" font-size="16">12</text><path d="M823 180V592.5" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(823 229.5)"><title>p12 · 4.5 cm · 2</title><circle r="10.5" fill="#175963"/><text y="5" class="num">2</text></g>
+<g transform="translate(823 290)"><title>p12 · 10 cm · 1</title><circle r="10.5" fill="#175963"/><text y="5" class="num">1</text></g>
+<g transform="translate(823 350.5)"><title>p12 · 15.5 cm · 1</title><circle r="10.5" fill="#175963"/><text y="5" class="num">1</text></g>
+<g transform="translate(823 411)"><title>p12 · 21 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+</g>
+<g id="p13"><text x="883" y="162" class="bold" font-size="16">13</text><path d="M883 180V543" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(883 229.5)"><title>p13 · 4.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(883 295.5)"><title>p13 · 10.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(883 356)"><title>p13 · 16 cm · 4</title><circle r="10.5" fill="#175963"/><text y="5" class="num">4</text></g>
+<g transform="translate(883 422)"><title>p13 · 22 cm · 6</title><circle r="10.5" fill="#175963"/><text y="5" class="num">6</text></g>
+</g>
+<g id="p14"><text x="943" y="162" class="bold" font-size="16">14</text><path d="M943 180V482.5" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(943 229.5)"><title>p14 · 4.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(943 290)"><title>p14 · 10 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(943 345)"><title>p14 · 15 cm · 4</title><circle r="10.5" fill="#175963"/><text y="5" class="num">4</text></g>
+<g transform="translate(943 405.5)"><title>p14 · 20.5 cm · 6</title><circle r="10.5" fill="#175963"/><text y="5" class="num">6</text></g>
+</g>
+<g id="p15"><text x="1003" y="162" class="bold" font-size="16">15</text><path d="M1003 180V504.5" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(1003 229.5)"><title>p15 · 4.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(1003 295.5)"><title>p15 · 10.5 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+<g transform="translate(1003 356)"><title>p15 · 16 cm · 4</title><circle r="10.5" fill="#175963"/><text y="5" class="num">4</text></g>
+<g transform="translate(1003 416.5)"><title>p15 · 21.5 cm · 5</title><circle r="10.5" fill="#175963"/><text y="5" class="num">5</text></g>
+</g>
+<g id="p16"><text x="1063" y="162" class="bold" font-size="16">16</text><path d="M1063 180V664" stroke="#99876e" stroke-width="2.4"/>
+<g transform="translate(1063 411)"><title>p16 · 21 cm · 3</title><circle r="10.5" fill="#175963"/><text y="5" class="num">3</text></g>
+</g>
+<path d="M75 682h482 M612 682h482" stroke="#b9c7bf" stroke-width="2"/>
+<text x="106" y="710" font-size="22" class="bold">18</text>
+<text x="166" y="710" font-size="22" class="bold">14</text>
+<text x="226" y="710" font-size="22" class="bold">13</text>
+<text x="286" y="710" font-size="22" class="bold">7</text>
+<text x="346" y="710" font-size="22" class="bold">16</text>
+<text x="406" y="710" font-size="22" class="bold">16</text>
+<text x="466" y="710" font-size="22" class="bold">15</text>
+<text x="526" y="710" font-size="22" class="bold">3</text>
+<text x="643" y="710" font-size="22" class="bold">18</text>
+<text x="703" y="710" font-size="22" class="bold">14</text>
+<text x="763" y="710" font-size="22" class="bold">13</text>
+<text x="823" y="710" font-size="22" class="bold">7</text>
+<text x="883" y="710" font-size="22" class="bold">16</text>
+<text x="943" y="710" font-size="22" class="bold">16</text>
+<text x="1003" y="710" font-size="22" class="bold">15</text>
+<text x="1063" y="710" font-size="22" class="bold">3</text>
+<text x="42" y="709" font-size="20" class="bold">Σ</text>
+<circle cx="85" cy="752" r="9" fill="#175963"/><text x="105" y="758" class="left bold" font-size="17">Matching amounts sum to 102 on each side</text>
+<rect x="620" y="743" width="18" height="18" rx="3" fill="#b64920"/><text x="651" y="758" class="left bold" font-size="17">Separate lower knots add 7 on the left</text>
+<text x="42" y="790" class="left muted" font-size="15">OKR 2.1.0 · KH0241 · Vertical scale follows recorded cluster starts. Horizontal spacing is schematic. Side cords and thread markers omitted.</text></svg>
