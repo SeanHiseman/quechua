@@ -49,14 +49,29 @@ Power before the run was 96% even for a colour effect at half strength, with und
 
 - **Exchanges.** This is the cleanest case, since nothing is missing and "place" has one meaning. Colour is not shown
   there. An earlier study (below) found the same.
-- **Left out or added.** Here a cord can be "in its place" in more than one way. Added after the run ([after.py](after.py),
+- **Left out or added: what it can mean.** When a group skips a colour, the later cords move up one place, so "the
+  amount follows its colour" and "the amount keeps its slot, and one slot was skipped" say the same thing; colour is then
+  the visible label of the slot. Only exchanged colours separate colour from slot, and there the estimate favours place
+  (0.84 against 0.16, though neither is clearly shown). Added after the run ([after.py](after.py),
   [after.txt](after.txt)): counting places from the last cord, or stretching the template over the group, leaves colour at
-  0.87 to 0.89 (p 0.035 to 0.066). A maker leaving a gap where a category had nothing would produce this result, but so
-  might other habits we did not model.
+  0.87 to 0.89 (p 0.035 to 0.066).
 - **Few khipus carry it.** Removing one khipu can lift p above 0.05 or put place ahead of colour. The weight is uneven:
   HP017 and UR195 (both strong colour khipus in the earlier study) and HP003 hold about half.
 - Only 4 khipus use plain colour codes throughout; nothing can be said about them alone.
 - Who knotted the khipus is unknown, and "family" is only a coarse find place.
+
+## Can it be taken further? Not with the data we have
+
+Counts made after the run, by one program not included here; no amounts or short-group widths were read.
+
+- **A fresh sample: none.** In our copy of the Khipu Field Guide (730 workbooks), no khipu outside Open Khipu Repository
+  2.1.0 has both a template and an irregular group. The 33 khipus with only two regular groups needed are not fresh: their
+  result is in the table above.
+- **Did makers leave a gap where a colour is missing?** If so, colour was not needed to tell which cord was missing; if
+  not, it was the only visible sign. Neither database records where each cord sits inside a group, only where groups lie.
+  Group widths exist for 26 usable groups (8 khipus, 6 find places; 14 groups on one khipu), mostly rounded to 0.5 cm,
+  about two cord spacings. In a simulation a test would find gaps, if all were left, 75% of the time, but would show
+  their absence only 33% of the time. It was not run.
 
 ## What it means
 
