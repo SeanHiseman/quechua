@@ -1,0 +1,8 @@
+UR063   seriated        -> UR068   seriated        Urton and Brezine 2005, Puruchuco
+UR068   seriated        -> UR067   seriated        Urton and Brezine 2005, Puruchuco
+UR278   both            -> UR266   seriated        dariodemh/quipus, Inkawasi
+UR278   both            -> UR275   seriated        dariodemh/quipus, Inkawasi
+UR273A  seriated        -> UR266   seriated        dariodemh/quipus, Inkawasi
+UR273B  seriated        -> UR266   seriated        dariodemh/quipus, Inkawasi
+UR270   both            -> UR274B  seriated        dariodemh/quipus, Inkawasi (proposed there)
+AS149   not in database -> AS143   not in database VladimirMoor/khipu-links

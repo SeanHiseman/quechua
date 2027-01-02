@@ -1,0 +1,4 @@
+khipus with pendants 610 {'neither': 258, 'seriated': 164, 'both': 85, 'banded': 103}
+largest value zero (left out) 7 | in the regression 260
+ln odds seriated = -1.182 + 0.755 * log10(largest pendant value); se 0.164, z 4.61
+Thesis: banded 101, seriated 168, 262 in the regression, -1.209 + 0.786, se 0.164, z 4.79

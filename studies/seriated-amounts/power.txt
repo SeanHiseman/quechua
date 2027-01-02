@@ -1,0 +1,5 @@
+sample 253 khipus (94 banded, 159 seriated), 81 families
+thesis effect: standardised difference 0.639; family share of noise 0.07; sd 0.802
+thesis effect            passes 0.99   upper bound below half the thesis effect 0.00
+half                     passes 0.62   upper bound below half the thesis effect 0.03
+none (false positives)   passes 0.03   upper bound below half the thesis effect 0.62

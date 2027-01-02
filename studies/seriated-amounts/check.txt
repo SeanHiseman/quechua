@@ -1,0 +1,22 @@
+sample 253: banded 94, seriated 159, families 81
+MAIN                               b +0.2467 se 0.0914 families 81 p 0.008495 interval +0.0648 +0.4286
+thesis measure, no length term     b +0.5240 se 0.1012 families 81 p 1.641e-06 interval +0.3226 +0.7254
+VERDICT: THE CLAIM STANDS
+1 median non-zero amount           b +0.1115 se 0.1089 families 81 p 0.3089 interval -0.1052 +0.3282
+2 K=10                             b +0.2811 se 0.0921 families 79 p 0.003095 interval +0.0978 +0.4645
+3 broken cords as zero             b +0.2217 se 0.0905 families 78 p 0.01664 interval +0.0414 +0.4020
+4 thesis measure with length       b +0.3428 se 0.0987 families 81 p 0.0008336 interval +0.1464 +0.5392
+5 quarters of length               b +0.2262 se 0.0895 families 81 p 0.01349 interval +0.0480 +0.4044
+   quarter 1: banded n=41, seriated n=22, difference +0.2034
+   quarter 2: banded n=23, seriated n=42, difference +0.2654
+   quarter 3: banded n=22, seriated n=41, difference +0.2264
+   quarter 4: banded n=8, seriated n=54, difference +0.1892
+6 families weighted equally        b +0.3046 se 0.1376 families 81 p 0.02968 interval +0.0308 +0.5784
+7 within family                    b +0.2896 se 0.1076 families 21 p 0.014 interval +0.0653 +0.5140
+   ica: banded 9, seriated 9, difference +0.4135
+   incahuasi: banded 7, seriated 17, difference +1.0273
+   museum: museo temple radicati: banded 3, seriated 5, difference -0.0132
+   pachacamac: banded 16, seriated 29, difference +0.1731
+8 khipus labelled 1                real 243.0000 | shuffled median 282.0000, 95% range 275.0000 to 291.0000
+8 slope of label on log10 largest  real 0.5045 | shuffled median 0.3655, 95% range 0.3080 to 0.4437
+8 difference in mean z             real 0.1102 | shuffled median -0.0043, 95% range -0.0572 to 0.0550

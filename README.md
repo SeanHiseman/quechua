@@ -54,6 +54,7 @@ There is also an [archive search prompt](studies/chucuito-herd-account/archive-s
 
 - [Do khipus from different places fill in one form of nine places?](studies/nine-place-form/README.md) (same layout, different content)
 - [What goes with an amount when it is knotted again?](studies/travels-with-amount/README.md) (nothing established)
+- [Do khipus with repeating colour sequences hold larger amounts?](studies/seriated-amounts/README.md) (re-check of a published result: it stands, at a smaller size)
 
 ## Running the scripts
 
