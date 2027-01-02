@@ -1,0 +1,63 @@
+term_es,term_en,group,search,recitations,quechua,quechua_source,quechua_type,aymara,aymara_source,aymara_type,note
+maíz,maize,staples,ma[ií]z,26,çara,AR14; ST*,own word,tonco,B,own word,"AR14 also gives çara as ""a peso of silver"""
+papas,potatoes,staples,papas?,13,papa,ST; AR14; GH,own word,amca; choque,B,own word,Bertonio spells potato and gold alike (choque). The modern transcription separates ch'uqi (potato) from chuqi (gold)
+chuño,freeze-dried potatoes,staples,chuño,10,chuñu,AR14; GH,own word,cchuñu,B,own word,Same word in both languages. Sacaca (m_17) explains one load of chuño as half a fanega
+quinua,quinoa,staples,quinua,12,,,,hupa,B,own word,Quechua entry not found in the scans
+coca,coca,staples,coca,13,,,,coca,B,own word,Quechua headword not legible in the scans
+ají,chilli pepper,staples,aj[ií],6,vchu; vcho,AR14; ST,own word,huayka,B,own word,
+sal,salt,staples,sal,21,cachi,GH; ST,own word,hayu,B,own word,
+pescado,fish,staples,pescados?,11,challhua,AR14; ST,own word,chaulla,B,own word,
+huevos,eggs,staples,huevos?,16,runtu,GH,own word,kauna,B,own word,
+miel,honey,staples,miel,7,,,,miski,B,own word,Quechua headword not legible in the scans
+chicha,maize beer,staples,chicha,6,aka,GH,own word,kusa,B,own word,
+leña,firewood,staples,leña,8,yamta; llamta,ST,own word,lahua,B,own word,
+carneros,"llamas, or male llamas (later also rams)",animals,carneros?,16,llama; vrcco llama (male),GH; GH*,"own word, meaning extended",caura; orco caura (male),B; B-mod,"own word, meaning extended",Spanish texts use the same word for llamas and Castilian rams
+ovejas,female llamas (later also sheep),animals,ovejas?,22,llama,GH,"own word, meaning extended",caura ccachu,B,compound,"Aymara is ""llama + female"""
+pacos,alpacas,animals,pacos?,4,pacco,GH,own word,,,,Pacos can also be a name or part of a phrase in the recitations
+ovejas de Castilla,sheep,introduced,ovejas? de castilla,1,Castilla llama,GH,compound,ouisa,B,borrowed,"Quechua describes, Aymara borrows"
+lana,wool,cloth,lana,15,millhua,GH; AR14,own word,ttaura,B,own word,"Quechua seen only inside longer words, such as millhuaçapa ""woolly"""
+"ropa, vestidos",clothing,cloth,ropa|vestidos?,16,ppacha,GH,own word,isi,B,own word,
+cumbi,fine tapestry cloth,cloth,cumb[ie],5,ccumpi,GH,own word,qumpi (modern spelling),B-mod,own word,Same word in both languages
+abasca,plain cloth,cloth,abasca,6,ahuasca,GH*,own word,,,,
+ojotas,sandals,cloth,ojotas?,8,vssuta; vxota,GH; ST*,own word,hisccu,B,own word,
+costales,sacks,goods,costal(?:es)?,15,,,,cutama,B,own word,
+ollas,cooking pots,goods,ollas?,6,manca,GH,own word,phuccu,B,own word,
+cántaros,jars,goods,c[áa]ntaros?,6,puyñu,GH,own word,huacolla (medium); humihua (small),B,own word,Quechua reading restored from a damaged scan
+plata,silver,metals,plata,19,ccollque; collqui,GH; AR14; ST,own word,collque,B,own word,Same word in both languages
+oro,gold,metals,oro,7,ccori; cori,GH; ST,own word,choque,B,own word,See potatoes
+cobre,copper,metals,cobre,5,anta,GH,own word,yauri,B,own word,
+plomo,lead,metals,plomo,6,titi,GH,own word,malla,B,own word,"In Aymara titi is tin, not lead"
+indios,people,people,indi[oa]s?,62,runa,GH,own word,haque,B,own word,
+mujeres,women,people,mujer(?:es)?,12,huarmi,GH,own word,marmi,B,own word,
+viejos,old people,people,viej[oa]s?,11,machu (man); paya (woman),GH,own word,achachi (man); apachi (woman),B,own word,
+viudas,widows,people,viud[oa]s?,10,ycma,GH,own word,hikhma,B,own word,Near-identical in both languages. Quechua reading restored from a damaged scan
+cacique,local lord,people,caciques?,41,curaca,GH; AR14,own word,mayco; mallco,B,own word,
+mitimaes,resettled people,people,mitimaes,22,mitmac,GH,own word,maluri; mitma,B,own word,
+"ayllu, parcialidad","kin group, section",people,ayllus?|parcialidad(?:es)?,18,ayllu,GH,own word,,,,
+pueblo,town,places,pueblos?,49,llacta,GH; AR14,own word,marca,B,own word,
+casa,house,places,casas?,29,huaci,GH,own word,vta,B,own word,
+fanega,fanega (dry measure),measures,[fh]anegas?,19,"yscay poccha (""two poccha"")",GH; AR14,number + unit,"maa huancara (""one huancara""); hanega",B,own word,"AR14 also has ""hanega medida: poccha"", so usage was not uniform"
+"media fanega, poccha",half fanega,measures,medias? [fh]anegas?|poc?chas?,4,poccha; huc poccha,GH; AR14,own word,,,,Named in recitations m_17 and m_59
+almud,almud (small dry measure),measures,almud(?:es)?,5,"ccullu tupu (""wooden measure"")",GH,compound,"tupuña kollo (""measuring wood"")",B,compound,"Same idea in both languages. GH glosses it ""celemín"""
+dineros,money,measures,dineros?,2,"ccollque ccollque (""silver silver"")",GH,doubled,reala,B,borrowed,GH also has undoubled forms for coins
+peso (de plata),silver peso,measures,pesos?,19,ccollque ccollque huarco; collque huarcu,GH,compound,"maa sara (""one sara"")",B,number + unit,Both the doubled and the single form are in GH
+marco (de plata),silver mark (8 ounces),measures,marcos?,8,"tahua huarco (""four huarco"")",GH*,number + unit,"pusi sara (""four sara"")",B-mod,number + unit,Same construction in both languages. Marcos is also a first name
+libra,pound,measures,libras?,6,guarco,ST,own word,,,,In Bertonio huarcu is one ounce
+arroba,arroba (25 pounds),measures,arrobas?,9,topo,ST*,own word,,,,Setlak 2022 found no entry. Setlak 2024 cites this one
+gallinas,hens,introduced,gallinas?,19,atahuallpa; atapaliba,GH*; ST*,"own word, meaning extended",,,,
+puercos,pigs,introduced,puercos?,12,sinturi; coche,ST,"own word, meaning extended",ccuchi,B*,borrowed,Sinturi is the native peccary
+caballos,horses,introduced,caballos?,13,caballo,GH*,borrowed,lama (lame horse or llama),B*,"own word, meaning extended","The Aymara entry means a lame animal, so it is weak evidence for horses sharing a llama sign"
+trigo,wheat,introduced,trigo,12,çara,ST*,"own word, meaning extended",tirico,B,borrowed,"Santo Tomás glosses çara as ""wheat, or maize"""
+arcabuces,firearms,introduced,arcabu(?:z|ces),4,"yllappa (""thunder"")",GH*; ST*,"own word, meaning extended","yllapa; kakhcha (""thunder"")",B*,"own word, meaning extended",
+cascos,helmets,introduced,cascos?,0,"qquillay chuco (""iron hat"")",GH,compound,"yauri vma chucu (""copper head hat"")",B*,compound,
+"jáquimas, cabestros",halters,introduced,j[áa]quimas?|cabestros?,15,cencapa,GH*,"own word, meaning extended",makuña,B*,"own word, meaning extended",Llama halters
+cinchas,girths,introduced,cinchas?,12,"chumbi; chumpi (""belt"")",ST*; GH*,"own word, meaning extended",,,,
+alpargates,rope sandals,introduced,alpargat[ea]s?,7,llanqui; vxota,ST*,"own word, meaning extended",hisccu,B,"own word, meaning extended",Same words as sandals
+sebo,tallow,introduced,sebo,11,vira,AR14; ST,own word,liki,B*,own word,
+patos,ducks,animals,patos?,11,ñuñuma,ST,own word,,,,
+perdices,partridges,animals,perdi(?:z|ces),11,yuttu; pissaca,GH*; ST*,own word,,,,Native tinamous
+venados,deer,animals,venados?,2,taruca; lluychu,GH*; AR*,own word,,,,
+picas,pikes,introduced,picas?,6,"hatuchak chuqui (""big lance"")",GH*,compound,chuqui (lance),B,"own word, meaning extended",
+toldos,"awnings, tents",goods,toldos?,4,carpa,GH*; ST*,own word,carpa,B*,own word,Same word in both languages
+mayordomo,steward,people,mayordomos?,3,tocric; camayoc,ST; GH*,"own word, meaning extended",,,,
+pólvora,gunpowder,introduced,p[óo]lvora,1,,,,,,,Setlak found no entry in any of the four dictionaries

@@ -16,6 +16,11 @@ Start with [the four-cord colour pattern](studies/ica-colour-pattern/README.md).
 - [Reading a Santa Valley account across 100](studies/santa-decimal-places/README.md)
 - [What can the Santa accounts be counting?](studies/santa-cohorts/README.md)
 - [Can cord colours distinguish two balances?](studies/santa-balances/README.md)
+- [A loose cord on UR092 and the Santa total of 359](studies/santa-register/README.md)
+
+### Paracas
+
+- [How a colour cue and two balances point to 120 on UR118](studies/paracas-fields/README.md)
 
 ### Leymebamba
 
@@ -38,6 +43,9 @@ Start with [the four-cord colour pattern](studies/ica-colour-pattern/README.md).
 ### Inkawasi and Chucuito
 
 - [Two possible adjustment entries at Inkawasi](studies/inkawasi-adjustments/README.md)
+- [Do some figure-eight knots count as halves? Reconstructing an Inkawasi account of 1,505](studies/inkawasi-halves/README.md)
+- [Twelve entries shared across two Inkawasi khipus?](studies/inkawasi-twelve/README.md)
+- [A possible 220 on UR271 and two rows of eleven](studies/inkawasi-ur271/README.md)
 - [A possible misplaced group of 507 animals in a Chucuito khipu recitation](studies/chucuito-herd-account/README.md)
 
 There is also an [archive search prompt](studies/chucuito-herd-account/archive-search.md) for a documentary counterpart to Santa Valley UR089.
