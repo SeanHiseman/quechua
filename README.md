@@ -50,6 +50,10 @@ Start with [the four-cord colour pattern](studies/ica-colour-pattern/README.md).
 
 There is also an [archive search prompt](studies/chucuito-herd-account/archive-search.md) for a documentary counterpart to Santa Valley UR089.
 
+### Across regions
+
+- [Do khipus from different places fill in one form of nine places?](studies/nine-place-form/README.md) (same layout, different content)
+
 ## Running the scripts
 
 Python 3.11 or later, standard library only. Put the inputs in [`data/`](data/README.md), then run a script from the repository root:
