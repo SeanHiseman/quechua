@@ -1,0 +1,17 @@
+FAKE (shuffled amounts)
+MAIN: khipus 19 families 11 irregular groups 121 cells 272  a(colour) 0.195  b(place) 0.412  family-sign p 0.3545 (for b 0.0820)  placebo p 0.7556 (mean a 0.403)
+VERDICT: cannot tell
+1 left-out and added only: khipus 15 families 9 irregular groups 52 cells 126  a(colour) 0.376  b(place) 0.373  family-sign p 0.4023 (for b 0.1211)  placebo p 0.2160 (mean a 0.049)
+2 two exact groups: khipus 33 families 14 irregular groups 158 cells 374  a(colour) -0.431  b(place) 0.270  family-sign p 0.7061 (for b 0.1550)  placebo p 0.8074 (mean a -0.314)
+3 broken used: khipus 21 families 11 irregular groups 149 cells 351  a(colour) -0.365  b(place) 0.024  family-sign p 0.9277 (for b 0.4619)  placebo p 1.0000 (mean a 0.465)
+4 no zero amounts: khipus 17 families 9 irregular groups 83 cells 183  a(colour) -0.081  b(place) 0.006  family-sign p 0.7246 (for b 0.4941)  placebo p 0.2128 (mean a -0.245)
+5 first place left out: khipus 13 families 6 irregular groups 63 cells 138  a(colour) 0.586  b(place) 0.622  family-sign p 0.4062 (for b 0.1250)  placebo p 0.5216 (mean a 0.602)
+6 subtotals left out: khipus 19 families 11 irregular groups 120 cells 270  a(colour) -0.033  b(place) 0.221  family-sign p 0.6123 (for b 0.0781)  placebo p 0.0120 (mean a -0.597)
+7 copied groups once: khipus 19 families 11 irregular groups 119 cells 268  a(colour) 0.195  b(place) 0.436  family-sign p 0.3486 (for b 0.0762)  placebo p 0.7680 (mean a 0.408)
+8 plain colours only: khipus 4 families 3 irregular groups 15 cells 35  a(colour) 0.263  b(place) 1.206  family-sign p 0.2500 (for b 0.2500)  placebo p 0.5442 (mean a 0.131)
+9 without family: a from -0.295 to 0.345, family-sign p from 0.2617 to 0.8105; lowest a without pachacamac
+9 without recorder: a from -0.417 to 0.586, family-sign p from 0.2344 to 0.8984; lowest a without HP
+10 only swap: khipus 12 families 9 irregular groups 69 cells 146  a(colour) -0.151  b(place) 0.243  family-sign p 0.6992 (for b 0.2441)
+10 only skip: khipus 8 families 4 irregular groups 27 cells 70  a(colour) -1.043  b(place) 0.415  family-sign p 0.8750 (for b 0.1250)
+10 only add: khipus 3 families 2 irregular groups 3 cells 10  a(colour) 1.881  b(place) 1.855  family-sign p 0.5000 (for b 0.5000)
+10 only skip+add: khipus 10 families 8 irregular groups 22 cells 46  a(colour) 0.139  b(place) 0.431  family-sign p 0.3906 (for b 0.1953)

@@ -1,0 +1,54 @@
+all irregular
+  colour 0.56, place first 0.47; family-sign p for colour 0.0010
+  colour 0.58, place last 0.16; family-sign p for colour 0.0088
+  colour 0.56, place stretched 0.27; family-sign p for colour 0.0283
+  colour 0.57, place first 0.48, last -0.04; family-sign p for colour 0.0029
+left-out and added only
+  colour 0.89, place first 0.04; family-sign p for colour 0.0273
+  colour 0.88, place last 0.05; family-sign p for colour 0.0391
+  colour 0.87, place stretched 0.07; family-sign p for colour 0.0664
+  colour 0.87, place first 0.02, last 0.05; family-sign p for colour 0.0352
+exchanged only
+  colour 0.16, place first 0.84; family-sign p for colour 0.2754
+  colour -0.30, place last 0.16; family-sign p for colour 0.7832
+  colour -0.26, place stretched 0.33; family-sign p for colour 0.7520
+  colour 0.32, place first 1.03, last -0.37; family-sign p for colour 0.1602
+leave one khipu out: colour 0.32 to 0.63, p up to 0.1152 (without UR195)
+  family huacho                                        khipus 3 cells  66  colour  -0.45 place   0.09
+  family ica                                           khipus 1 cells  92  colour  -2.00 place  -1.90
+  family incahuasi                                     khipus 2 cells  12  colour  -0.02 place   1.07
+  family leymebamba                                    khipus 1 cells  10  colour   0.60 place   0.24
+  family museum: dallas museum of art                  khipus 1 cells   4  colour   0.00 place   0.00
+  family museum: lowie museum, university of californi khipus 1 cells   2  colour   0.00 place   0.00
+  family museum: museo nacional de arqueologia, anthro khipus 1 cells   3  colour   1.43 place  -1.89
+  family museum: museo nacional de arqueología, antrop khipus 1 cells   7  colour   0.38 place  -1.07
+  family museum: museo nacional, lima, peru            khipus 1 cells   5  colour   1.17 place  -0.88
+  family museum: museo temple radicati                 khipus 1 cells   8  colour   3.52 place  -1.57
+  family pachacamac                                    khipus 6 cells  63  colour   0.78 place   0.63
+  share of information 0.27 HP017 pachacamac; without it colour 0.32 place 0.59
+  share of information 0.13 UR195 huacho; without it colour 0.52 place 0.53
+  share of information 0.12 HP003 pachacamac; without it colour 0.61 place 0.38
+  share of information 0.10 UR011 leymebamba; without it colour 0.60 place 0.55
+  share of information 0.08 UR199 pachacamac; without it colour 0.59 place 0.40
+  share of information 0.08 UR1109 ica; without it colour 0.58 place 0.47
+without HP017: colour 0.319 place 0.595, family-sign p 0.0029, placebo p 0.0002
+HP017 template ('MB:W', 'AB', 'RM', 'MB', 'W')
+    GG=0* MB:W=90 AB=1 RM=32 MB=56 W=54
+    MB:W=100 AB=1* RM=37 MB=58 W=41
+    MB:W=90 AB=0 RM=36 MB=70 W=53
+    MB:W=80 AB=1 RM=22 MB=62 W=53
+    W-KB=110* AB-KB=0* W:GG=5* MB=2 KB=0* MB=70 W=64*
+    KB=100* KB=4* GG:W=2 RM=1 KB=0* MB=114 W=63
+    AB=100 GG:W=3 KB=0* KB=0* MB=1 AB=76 W=76
+    AB:KB=100* GG:W=2 KB=0* KB=0* AB=1 AB=79 W=94
+    GG:W=2 KB=0* AB=1 MB=76* W=135
+    GG:W=2 KB=0* AB=1 AB=74 W=139
+    GG:W=2 KB=0* AB=1 AB=79 W=99
+    GG:W=1 KB=0* AB=1 MB=18 MB=93 W=90
+    GG:W=2 KB=0* AB=1 MB=89 W=99
+    AB:W=1* MB=1 MB=69 W=155
+    GG:W=2 KB=0* MB=1 MB=78 W=98
+    KB=0* RL=1 MB=71 W=83
+    KB=0* RL=1 MB=74 W=84
+    AB:KB=3 MB=0* KB=0* MB=69 W=0*
+    RL=1 MB=0* W=54

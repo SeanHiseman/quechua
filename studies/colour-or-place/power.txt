@@ -1,0 +1,15 @@
+main sample: khipus 19, families 11, irregular groups 121, cords off their place 204; column share of within-group variance: median 0.60
+  truth colour  strength 1.0: family signs pass 100%, placebo pass 100%, verdict "colour" 100%
+  truth colour  strength 0.5: family signs pass 98%, placebo pass 98%, verdict "colour" 96%
+  truth place   strength 1.0: family signs pass 5%, placebo pass 11%, verdict "colour" 0%
+  truth neither strength 0.0: family signs pass 5%, placebo pass 2%, verdict "colour" 1%
+skips and additions only: khipus 15, families 9, irregular groups 52, cords off their place 75; column share of within-group variance: median 0.65
+  truth colour  strength 1.0: family signs pass 100%, placebo pass 100%, verdict "colour" 100%
+  truth colour  strength 0.5: family signs pass 90%, placebo pass 92%, verdict "colour" 86%
+  truth place   strength 1.0: family signs pass 7%, placebo pass 10%, verdict "colour" 0%
+  truth neither strength 0.0: family signs pass 4%, placebo pass 1%, verdict "colour" 0%
+two exact groups enough: khipus 33, families 14, irregular groups 158, cords off their place 278; column share of within-group variance: median 0.65
+  truth colour  strength 1.0: family signs pass 100%, placebo pass 100%, verdict "colour" 100%
+  truth colour  strength 0.5: family signs pass 99%, placebo pass 94%, verdict "colour" 92%
+  truth place   strength 1.0: family signs pass 7%, placebo pass 20%, verdict "colour" 0%
+  truth neither strength 0.0: family signs pass 5%, placebo pass 10%, verdict "colour" 0%
