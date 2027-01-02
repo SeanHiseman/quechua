@@ -53,6 +53,7 @@ There is also an [archive search prompt](studies/chucuito-herd-account/archive-s
 ### Across regions
 
 - [Do khipus from different places fill in one form of nine places?](studies/nine-place-form/README.md) (same layout, different content)
+- [What goes with an amount when it is knotted again?](studies/travels-with-amount/README.md) (nothing established)
 
 ## Running the scripts
 

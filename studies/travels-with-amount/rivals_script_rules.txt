@@ -1,0 +1,71 @@
+1 size
+  similar amount, pool = second khipu                  excess +0.106 p 0.0000 families varying 8/14 cords 227
+  similar amount and same place, pool = second khipu   excess +0.029 p 0.0007 families varying 4/14 cords 227
+  similar amount, pool = first khipu                   excess +0.076 p 0.0003 families varying 9/14 cords 227
+  similar amount and same place, pool = first khipu    excess +0.009 p 0.2829 families varying 6/14 cords 227
+2 place
+  same place, group of same size, pool = second khipu  excess +0.031 p 0.0009 families varying 4/14 cords 227
+  same place from the end, pool = second khipu         excess +0.056 p 0.0001 families varying 6/14 cords 227
+  same place, group of same size, pool = first khipu   excess +0.033 p 0.0351 families varying 5/14 cords 227
+  same place from the end, pool = first khipu          excess +0.060 p 0.0013 families varying 6/14 cords 227
+3 copying
+ within one khipu: 11 runs
+  shift control                                        excess +0.000 p 1.0000 families varying 0/4 cords 11
+  place control                                        excess +0.054 p 0.0172 families varying 1/4 cords 82
+ between khipus: 21 runs
+  shift control                                        excess +0.086 p 0.0000 families varying 4/11 cords 21
+  place control                                        excess +0.064 p 0.0000 families varying 5/11 cords 145
+ whole copies (>=80% of shorter): 0 runs
+  shift control                                        excess +nan p 1.0000 families varying 0/0 cords 0
+  place control                                        excess +nan p 1.0000 families varying 0/0 cords 0
+ partial copies (<80%): 21 runs
+  shift control                                        excess +0.086 p 0.0000 families varying 4/11 cords 21
+  place control                                        excess +0.064 p 0.0000 families varying 5/11 cords 145
+4 sums
+  runs tied to an account structure: 2
+  cords equal to the sum of their side cords: 0
+  without account runs, place control                  excess +0.055 p 0.0000 families varying 5/13 cords 207
+  without account runs, shift control                  excess +0.072 p 0.0000 families varying 4/13 cords 30
+  without sum cords, place control                     excess +0.066 p 0.0000 families varying 6/14 cords 227
+  without sum cords, shift control                     excess +0.067 p 0.0000 families varying 4/14 cords 32
+5 dependence
+  shift: families +4 -0 zero 10; sign test p 0.0625; sign flip p 0.0625; worst leave-one-out p 0.0027; worst leave-two-out p 0.0270
+      UR137    +0.278 cords 6
+      UR233    +0.267 cords 27
+      AS173    +0.245 cords 7
+      UR021    +0.153 cords 12
+      UR1149   +0.000 cords 8
+      UR247    +0.000 cords 7
+      UR1126   +0.000 cords 15
+      UR1123   +0.000 cords 16
+      UR1109   +0.000 cords 19
+      UR122    +0.000 cords 5
+      UR267A   +0.000 cords 6
+      UR1131   +0.000 cords 33
+      UR1084   +0.000 cords 58
+      UR068    +0.000 cords 8
+  place: families +5 -1 zero 8; sign test p 0.1094; sign flip p 0.0312; worst leave-one-out p 0.0002; worst leave-two-out p 0.0030
+      UR1123   +0.290 cords 16
+      UR021    +0.220 cords 12
+      UR1126   +0.216 cords 15
+      AS173    +0.119 cords 7
+      UR233    +0.082 cords 27
+      UR1149   +0.000 cords 8
+      UR247    +0.000 cords 7
+      UR1109   +0.000 cords 19
+      UR122    +0.000 cords 5
+      UR267A   +0.000 cords 6
+      UR1084   +0.000 cords 58
+      UR068    +0.000 cords 8
+      UR137    +0.000 cords 6
+      UR1131   -0.002 cords 33
+6 recording
+  runs with identical knot positions: 0
+ without those: 32 runs
+  shift control                                        excess +0.067 p 0.0000 families varying 4/14 cords 32
+  place control                                        excess +0.066 p 0.0000 families varying 6/14 cords 227
+ different recording series: 12 runs
+  shift control                                        excess +0.046 p 0.1681 families varying 1/6 cords 12
+  place control                                        excess -0.000 p 1.0000 families varying 1/6 cords 75
+numbers on side cords where both entries have them
+  both 19 same numbers 8 only one 25

@@ -1,0 +1,1 @@
+power q=0.5 side 0.49

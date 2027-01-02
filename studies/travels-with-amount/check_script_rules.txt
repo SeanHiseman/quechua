@@ -1,0 +1,44 @@
+runs 38 after same-object rule 32 cords 227 families 14 shuffled mean (not run)
+  AS173    AS159      1-7   AS173      2-8   n=7 score=38
+  UR021    UR009    130-119 UR021     25-36  n=12 score=56
+  UR068    UR064     43-50  UR068     44-51  n=8 score=55
+  UR1084   HP055    115-122 HP055    127-134 n=8 score=55
+  UR1084   HP055    117-122 UR1084   114-119 n=6 score=49
+  UR1084   HP055     66-72  HP055     79-85  n=7 score=49
+  UR1084   HP055     67-72  UR1084    78-83  n=6 score=49
+  UR1084   HP055      3-8   HP055     16-21  n=6 score=47
+  UR1084   HP055    165-171 HP055    178-184 n=7 score=32
+  UR1084   HP055    153-158 UR1084   175-180 n=6 score=31
+  UR1084   UR1084    93-98  UR1084   105-110 n=6 score=48
+  UR1084   UR1084    44-49  UR1084    69-74  n=6 score=48
+  UR1109   UR1109    22-29  UR1109    37-44  n=8 score=69
+  UR1109   UR1109   230-234 UR1109   243-247 n=5 score=44
+  UR1109   UR1109    59-64  UR1109    74-79  n=6 score=43
+  UR1123   UR1114    35-50  UR1123    36-51  n=16 score=75
+  UR1126   UR1126     8-22  UR1126    30-44  n=15 score=83
+  UR1131   MM008     16-22  UR212      6-12  n=7 score=39
+  UR1131   MM008     10-6   UR1131   137-141 n=5 score=35
+  UR1131   MM015     13-5   UR212    182-190 n=9 score=58
+  UR1131   MM016     11-5   UR212    142-148 n=7 score=57
+  UR1131   MM016     15-19  UR1131    35-39  n=5 score=50
+  UR1149   UR1149    16-23  UR1149    24-31  n=8 score=100
+  UR122    KH0049    90-94  UR122     54-58  n=5 score=69
+  UR137    QU002     12-17  UR137     13-18  n=6 score=31
+  UR233    UR1175    37-41  UR233     46-50  n=5 score=40
+  UR233    UR1175    57-61  UR233     70-74  n=5 score=39
+  UR233    UR1175    42-48  UR233     52-58  n=7 score=37
+  UR233    UR1175    32-36  UR233     40-44  n=5 score=33
+  UR233    UR1175    82-86  UR233    100-104 n=5 score=31
+  UR247    AS125      1-7   UR247      1-7   n=7 score=98
+  UR267A   UR255      5-10  UR267A     4-9   n=6 score=67
+dropped as same object: [('AS033', 'UR1033B', 18), ('AS033', 'UR1033D', 16), ('AS033', 'UR1033F', 9), ('AS162', 'UR1162B', 5), ('AS033', 'UR1033F', 6), ('AS162', 'UR1162A', 7)]
+side    shift excess +0.067 p 0.0000 | worst leave-one-out p 0.0027 | new families (9) +0.058 p 0.0244 | informative cords only +0.259 p 0.0000
+side    place excess +0.091 p 0.0000 | worst leave-one-out p 0.0002 | new families (9) +0.069 p 0.0000 | informative cords only +0.295 p 0.0005
+colour  shift excess +0.187 p 0.0000 | worst leave-one-out p 0.0002 | new families (9) +0.242 p 0.0000 | informative cords only +0.336 p 0.0000
+colour  place excess +0.062 p 0.0012 | worst leave-one-out p 0.0337 | new families (9) +0.090 p 0.0004 | informative cords only +0.103 p 0.0680
+knot    shift excess +0.047 p 0.0066 | worst leave-one-out p 0.1002 | new families (9) +0.003 p 0.8289 | informative cords only +0.205 p 0.0065
+knot    place excess +0.039 p 0.0092 | worst leave-one-out p 0.0865 | new families (9) +0.018 p 0.0303 | informative cords only +0.196 p 0.0048
+attach  shift excess +0.007 p 0.2785 | worst leave-one-out p 0.8360 | new families (9) +0.008 p 0.3316 | informative cords only +0.147 p 0.3039
+attach  place excess -0.001 p 0.5382 | worst leave-one-out p 0.6846 | new families (9) +0.001 p 0.5431 | informative cords only -0.003 p 0.5318
+ply     shift excess +0.000 p 1.0000 | worst leave-one-out p 1.0000 | new families (9) +0.000 p 1.0000 | informative cords only +nan p 1.0000
+ply     place excess +0.007 p 0.2807 | worst leave-one-out p 1.0000 | new families (9) +0.013 p 0.2807 | informative cords only +0.094 p 0.2807

@@ -1,0 +1,72 @@
+runs 68 after same-object rule 60 cords 483 families 28 shuffled mean 3.95
+  KH0022   KH0022    13-18  KH0022    40-45  n=6 score=37
+  KH0123   KH0123    22-29  KH0123    37-44  n=8 score=71
+  KH0123   KH0123    59-64  KH0123    74-79  n=6 score=44
+  KH0123   KH0123   230-234 KH0123   243-247 n=5 score=43
+  KH0137   KH0128    35-50  KH0137    36-51  n=16 score=86
+  KH0137   KH0128    10-25  KH0128   170-185 n=16 score=39
+  KH0165   KH0165    16-23  KH0165    24-31  n=8 score=101
+  KH0190   KH0175     1-7   KH0190     2-8   n=7 score=46
+  KH0235   AS003      6-1   KH0235     5-10  n=6 score=37
+  KH0257   KH0245   130-119 KH0257    25-36  n=12 score=60
+  KH0257   KH0245    65-59  KH0257    85-91  n=7 score=31
+  KH0269   KH0269    31-41  KH0269    54-64  n=11 score=44
+  KH0304   KH0303    14-27  KH0304    14-27  n=14 score=74
+  KH0305   KH0301    37-50  KH0305    38-51  n=14 score=82
+  KH0305   KH0301    60-66  KH0305    62-68  n=7 score=35
+  KH0315   KH0300   101-110 KH0315     1-10  n=10 score=42
+  KH0352   KH0352    28-19  KH0352    46-55  n=10 score=35
+  KH0362   KH0049    83-94  KH0362    47-58  n=12 score=166
+  KH0380   KH0239    92-83  KH0380    22-31  n=10 score=31
+  KH0432   KH0156   135-131 KH0432    30-34  n=5 score=37
+  KH0464   KH0141     8-22  KH0141    30-44  n=15 score=86
+  KH0464   KH0141    86-91  KH0464     1-6   n=6 score=31
+  KH0469   KH0192    42-48  KH0470    52-58  n=7 score=41
+  KH0469   KH0192    57-61  KH0470    70-74  n=5 score=41
+  KH0469   KH0192    37-41  KH0470    46-50  n=5 score=40
+  KH0469   KH0192    32-36  KH0470    40-44  n=5 score=35
+  KH0469   KH0192   188-193 KH0469    83-88  n=6 score=32
+  KH0469   KH0192    82-86  KH0470   100-104 n=5 score=30
+  KH0473   KH0121    17-8   KH0473    14-23  n=10 score=86
+  KH0473   KH0121    26-21  KH0473     4-9   n=6 score=38
+  KH0473   KH0121     6-1   KH0473    25-30  n=6 score=36
+  KH0483   KH0140     1-12  KH0483     1-12  n=12 score=171
+  KH0503   KH0491     5-18  KH0503     4-17  n=14 score=157
+  KH0504   KH0492    43-48  KH0504    73-78  n=6 score=59
+  KH0514   KH0502    15-20  KH0514     8-13  n=6 score=85
+  KH0586   KH0097    44-50  KH0097    69-75  n=7 score=51
+  KH0586   KH0097   114-119 KH0586   117-122 n=6 score=50
+  KH0586   KH0097    93-98  KH0097   105-110 n=6 score=49
+  KH0586   KH0097    78-83  KH0586    67-72  n=6 score=49
+  KH0586   KH0097     1-5   KH0586     1-5   n=5 score=42
+  KH0586   KH0097   102-106 KH0586   129-133 n=5 score=40
+  KH0586   KH0097   124-130 KH0097   135-141 n=7 score=39
+  KH0586   KH0097     3-7   KH0097    16-20  n=5 score=37
+  KH0586   KH0097   175-180 KH0586   153-158 n=6 score=35
+  KH0586   KH0586   115-123 KH0586   127-135 n=9 score=59
+  KH0586   KH0586    66-72  KH0586    79-85  n=7 score=51
+  KH0586   KH0586     3-8   KH0586    16-21  n=6 score=47
+  KH0586   KH0586   165-171 KH0586   178-184 n=7 score=37
+  KH0608   KH0608     4-8   KH0608    32-36  n=5 score=30
+  KH0620   KH0616    55-60  KH0620    17-22  n=6 score=33
+  MM008    KH0147    35-39  MM016     15-19  n=5 score=51
+  MM008    KH0147   132-127 MM009      1-6   n=6 score=50
+  MM008    KH0147     1-6   MM015     15-20  n=6 score=49
+  MM008    KH0147   141-137 MM008      6-10  n=5 score=43
+  MM008    KH0450   194-182 MM015      1-13  n=13 score=92
+  MM008    KH0450   148-139 MM016      5-14  n=10 score=80
+  MM008    KH0450     6-12  MM008     16-22  n=7 score=39
+  QU002    KH0377    13-18  QU002     12-17  n=6 score=38
+  QU013    KH0143   190-172 QU013     73-91  n=19 score=61
+  QU013    KH0143   211-203 QU013     62-70  n=9 score=42
+dropped as same object: [('AS033', 'KH0036', 18), ('AS033', 'KH0038', 20), ('AS033', 'KH0037', 15), ('KH0138', 'KH0139', 7), ('AS033', 'KH0040', 9), ('AS162', 'KH0179', 5), ('AS162', 'KH0178', 7), ('AS033', 'KH0040', 6)]
+side    shift excess +0.046 p 0.0000 | worst leave-one-out p 0.0027 | new families (26) +0.043 p 0.0003 | informative cords only +0.175 p 0.0000
+side    place excess +0.045 p 0.0007 | worst leave-one-out p 0.0177 | new families (26) +0.035 p 0.0076 | informative cords only +0.181 p 0.0000
+colour  shift excess +0.170 p 0.0000 | worst leave-one-out p 0.0002 | new families (26) +0.181 p 0.0000 | informative cords only +0.284 p 0.0000
+colour  place excess +0.104 p 0.0000 | worst leave-one-out p 0.0002 | new families (26) +0.097 p 0.0000 | informative cords only +0.219 p 0.0000
+knot    shift excess +0.069 p 0.0004 | worst leave-one-out p 0.0027 | new families (26) +0.073 p 0.0004 | informative cords only +0.278 p 0.0001
+knot    place excess +0.039 p 0.0004 | worst leave-one-out p 0.0047 | new families (26) +0.040 p 0.0004 | informative cords only +0.278 p 0.0001
+attach  shift excess +0.001 p 0.4008 | worst leave-one-out p 0.8360 | new families (26) +0.002 p 0.4008 | informative cords only +0.032 p 0.4301
+attach  place excess -0.058 p 1.0000 | worst leave-one-out p 1.0000 | new families (26) -0.066 p 1.0000 | informative cords only -0.230 p 0.9992
+ply     shift excess +0.000 p 1.0000 | worst leave-one-out p 1.0000 | new families (26) +0.000 p 1.0000 | informative cords only +nan p 1.0000
+ply     place excess +0.002 p 0.2807 | worst leave-one-out p 1.0000 | new families (26) +0.002 p 0.2807 | informative cords only +0.094 p 0.2807

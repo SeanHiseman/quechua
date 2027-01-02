@@ -1,0 +1,99 @@
+1 size
+  similar amount, pool = second khipu                  excess +0.058 p 0.0001 families varying 19/28 cords 483
+  similar amount and same place, pool = second khipu   excess +0.025 p 0.0095 families varying 14/28 cords 483
+  similar amount, pool = first khipu                   excess +0.037 p 0.0067 families varying 17/28 cords 483
+  similar amount and same place, pool = first khipu    excess +0.003 p 0.3891 families varying 10/28 cords 483
+2 place
+  same place, group of same size, pool = second khipu  excess +0.038 p 0.0003 families varying 9/28 cords 483
+  same place from the end, pool = second khipu         excess +0.041 p 0.0006 families varying 17/28 cords 483
+  same place, group of same size, pool = first khipu   excess +0.042 p 0.0000 families varying 7/28 cords 483
+  same place from the end, pool = first khipu          excess +0.030 p 0.0093 families varying 13/28 cords 483
+3 copying
+ within one khipu: 18 runs
+  shift control                                        excess +0.004 p 0.6992 families varying 1/9 cords 18
+  place control                                        excess +0.042 p 0.0467 families varying 4/9 cords 144
+ between khipus: 42 runs
+  shift control                                        excess +0.056 p 0.0000 families varying 7/22 cords 42
+  place control                                        excess +0.049 p 0.0009 families varying 12/22 cords 339
+ whole copies (>=80% of shorter): 4 runs
+  shift control                                        excess +0.042 p 0.4980 families varying 1/4 cords 4
+  place control                                        excess -0.038 p 0.9590 families varying 1/4 cords 34
+ partial copies (<80%): 38 runs
+  shift control                                        excess +0.056 p 0.0001 families varying 6/19 cords 38
+  place control                                        excess +0.064 p 0.0001 families varying 11/19 cords 305
+4 sums
+  runs tied to an account structure: 6
+  cords equal to the sum of their side cords: 2
+  without account runs, place control                  excess +0.050 p 0.0004 families varying 13/26 cords 428
+  without account runs, shift control                  excess +0.045 p 0.0001 families varying 7/26 cords 54
+  without sum cords, place control                     excess +0.045 p 0.0008 families varying 16/28 cords 481
+  without sum cords, shift control                     excess +0.045 p 0.0001 families varying 8/28 cords 60
+5 dependence
+  shift: families +8 -0 zero 20; sign test p 0.0039; sign flip p 0.0039; worst leave-one-out p 0.0027; worst leave-two-out p 0.0040
+      QU002    +0.278 cords 6
+      KH0469   +0.259 cords 33
+      KH0190   +0.245 cords 7
+      KH0235   +0.167 cords 6
+      KH0362   +0.153 cords 12
+      KH0257   +0.096 cords 19
+      KH0352   +0.040 cords 10
+      KH0380   +0.040 cords 10
+      KH0483   +0.000 cords 12
+      KH0503   +0.000 cords 14
+      KH0165   +0.000 cords 8
+      MM008    +0.000 cords 52
+      KH0464   +0.000 cords 21
+      KH0473   +0.000 cords 22
+      KH0137   +0.000 cords 32
+      KH0514   +0.000 cords 6
+      KH0305   +0.000 cords 21
+      KH0304   +0.000 cords 14
+      KH0123   +0.000 cords 19
+      QU013    +0.000 cords 28
+      KH0586   +0.000 cords 82
+      KH0504   +0.000 cords 6
+      KH0269   +0.000 cords 11
+      KH0315   +0.000 cords 10
+      KH0432   +0.000 cords 5
+      KH0022   +0.000 cords 6
+      KH0620   +0.000 cords 6
+      KH0608   +0.000 cords 5
+  place: families +12 -4 zero 12; sign test p 0.0384; sign flip p 0.0185; worst leave-one-out p 0.0177; worst leave-two-out p 0.0420
+      KH0362   +0.438 cords 12
+      KH0022   +0.167 cords 6
+      KH0464   +0.154 cords 21
+      KH0432   +0.150 cords 5
+      QU002    +0.148 cords 6
+      KH0137   +0.145 cords 32
+      KH0257   +0.138 cords 19
+      KH0190   +0.119 cords 7
+      KH0469   +0.089 cords 33
+      QU013    +0.042 cords 28
+      KH0620   +0.033 cords 6
+      KH0269   +0.003 cords 11
+      KH0483   +0.000 cords 12
+      KH0503   +0.000 cords 14
+      KH0165   +0.000 cords 8
+      KH0473   +0.000 cords 22
+      KH0514   +0.000 cords 6
+      KH0305   +0.000 cords 21
+      KH0304   +0.000 cords 14
+      KH0123   +0.000 cords 19
+      KH0586   +0.000 cords 82
+      KH0504   +0.000 cords 6
+      KH0315   +0.000 cords 10
+      KH0608   +0.000 cords 5
+      KH0352   -0.005 cords 10
+      MM008    -0.095 cords 52
+      KH0380   -0.125 cords 10
+      KH0235   -0.152 cords 6
+6 recording
+  runs with identical knot positions: 0
+ without those: 60 runs
+  shift control                                        excess +0.046 p 0.0000 families varying 8/28 cords 60
+  place control                                        excess +0.045 p 0.0007 families varying 16/28 cords 483
+ different recording series: 11 runs
+  shift control                                        excess +0.111 p 0.0842 families varying 2/4 cords 11
+  place control                                        excess -0.014 p 0.6757 families varying 4/4 cords 92
+numbers on side cords where both entries have them
+  both 38 same numbers 13 only one 54

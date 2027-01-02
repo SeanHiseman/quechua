@@ -1,0 +1,17 @@
+runs 32 aligned cords 227 families 14 compared before 5
+left out as one object recorded twice: [('AS033', 'UR1033B'), ('AS033', 'UR1033D'), ('AS033', 'UR1033F'), ('AS162', 'UR1162A'), ('AS162', 'UR1162B')]
+colour          shift  excess +0.336 p 0.0000 families 7/8 above chance, worst leave-one-out p 0.0000, new families +0.435 p 0.0000 (5) pass True
+colour          place  excess +0.103 p 0.0684 families 7/11 above chance, worst leave-one-out p 0.1833, new families +0.155 p 0.0741 (6) pass False
+colour          not passed
+ply             shift  excess +0.000 p 1.0000 families 0/0 above chance, worst leave-one-out p 1.0000, new families +0.000 p 1.0000 (0) pass False
+ply             place  excess +0.094 p 0.2838 families 1/1 above chance, worst leave-one-out p 1.0000, new families +0.094 p 0.2777 (1) pass False
+ply             not passed
+attachment      shift  excess +0.147 p 0.3057 families 2/2 above chance, worst leave-one-out p 0.8328, new families +0.267 p 0.3296 (1) pass False
+attachment      place  excess -0.003 p 0.5292 families 1/2 above chance, worst leave-one-out p 0.6741, new families +0.009 p 0.5414 (1) pass False
+attachment      not passed
+knot direction  shift  excess +0.154 p 0.0444 families 2/2 above chance, worst leave-one-out p 0.3554, new families +0.000 p 1.0000 (0) pass False
+knot direction  place  excess +0.181 p 0.0085 families 4/4 above chance, worst leave-one-out p 0.0633, new families +0.270 p 0.1008 (1) pass False
+knot direction  not passed
+side cords      shift  excess +0.259 p 0.0000 families 4/4 above chance, worst leave-one-out p 0.0020, new families +0.261 p 0.0225 (2) pass True
+side cords      place  excess +0.295 p 0.0005 families 6/7 above chance, worst leave-one-out p 0.0072, new families +0.356 p 0.0000 (3) pass True
+side cords      PASS
